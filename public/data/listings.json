@@ -8332,7 +8332,7 @@
           "price": 179000
         }
       ],
-      "receivedAt": "2026-09-11T11:32:12.000Z",
+      "receivedAt": "2026-11-28T09:43:26.000Z",
       "rooms": 2,
       "source": "Casa.it",
       "sourceUrl": "https://www.casa.it/immobili/54664042/",
@@ -14494,10 +14494,10 @@
     },
     "emailAlerts": {
       "ok": true,
-      "checkedAt": "2026-11-27T14:50:24.000Z",
-      "count": 3,
+      "checkedAt": "2026-11-28T13:28:58.000Z",
+      "count": 1,
       "unresolved": 0,
-      "message": "3 annunci importati o aggiornati da 4 alert Gmail; 4 esclusi o senza dati idonei; 0 non risolti"
+      "message": "1 annunci importati o aggiornati da 3 alert Gmail; 7 esclusi o senza dati idonei; 0 non risolti"
     }
   }
 }
