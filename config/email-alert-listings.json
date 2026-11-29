@@ -6338,5 +6338,68 @@
         "capturedAt": "2026-11-27T14:50:24.000Z"
       }
     ]
+  },
+  {
+    "id": "idealista-37635528",
+    "externalId": "37635528",
+    "title": "Trilocale a Bardonecchia",
+    "location": "Bardonecchia",
+    "source": "Idealista",
+    "sourceUrl": "https://www.idealista.it/immobile/37635528/",
+    "price": 210000,
+    "sqm": 78,
+    "rooms": 3,
+    "receivedAt": "2026-11-29T08:00:38.000Z",
+    "firstSeenAt": "2026-11-29T08:00:38.000Z",
+    "lastSeenAt": "2026-11-29T08:00:38.000Z",
+    "status": "NEW",
+    "priceHistory": [
+      {
+        "price": 210000,
+        "capturedAt": "2026-11-29T08:00:38.000Z"
+      }
+    ]
+  },
+  {
+    "id": "casa-55328245",
+    "externalId": "55328245",
+    "title": "Appartamento in vendita Centro, Bardonecchia (TO)",
+    "location": "Bardonecchia",
+    "source": "Casa.it",
+    "sourceUrl": "https://www.casa.it/immobili/55328245/",
+    "price": 210000,
+    "sqm": 78,
+    "rooms": 3,
+    "receivedAt": "2026-11-29T09:39:17.000Z",
+    "firstSeenAt": "2026-11-29T09:39:17.000Z",
+    "lastSeenAt": "2026-11-29T09:39:17.000Z",
+    "status": "NEW",
+    "priceHistory": [
+      {
+        "price": 210000,
+        "capturedAt": "2026-11-29T09:39:17.000Z"
+      }
+    ]
+  },
+  {
+    "id": "immobiliare-135166511",
+    "externalId": "135166511",
+    "title": "Trilocale via Luigi Einaudi 9, Centro, Bardonecchia",
+    "location": "Bardonecchia",
+    "source": "Immobiliare.it",
+    "sourceUrl": "https://www.immobiliare.it/annunci/135166511/",
+    "price": 210000,
+    "sqm": 78,
+    "rooms": 3,
+    "receivedAt": "2026-11-29T08:03:16.000Z",
+    "firstSeenAt": "2026-11-29T08:03:16.000Z",
+    "lastSeenAt": "2026-11-29T08:03:16.000Z",
+    "status": "NEW",
+    "priceHistory": [
+      {
+        "price": 210000,
+        "capturedAt": "2026-11-29T08:03:16.000Z"
+      }
+    ]
   }
 ]
