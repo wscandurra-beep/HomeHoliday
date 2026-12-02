@@ -8313,7 +8313,7 @@
           "price": 160000
         }
       ],
-      "receivedAt": "2026-09-04T19:37:15.000Z",
+      "receivedAt": "2026-12-02T09:58:49.000Z",
       "rooms": 2,
       "source": "Idealista",
       "sourceUrl": "https://www.idealista.it/immobile/33867029/",
@@ -8617,7 +8617,7 @@
           "price": 170000
         }
       ],
-      "receivedAt": "2026-09-08T09:22:50.000Z",
+      "receivedAt": "2026-12-02T09:58:49.000Z",
       "rooms": 5,
       "source": "Idealista",
       "sourceUrl": "https://www.idealista.it/immobile/36461842/",
@@ -10108,7 +10108,7 @@
       "price": 150000,
       "sqm": 35,
       "rooms": 1,
-      "receivedAt": "2026-09-19T09:26:17.000Z",
+      "receivedAt": "2026-12-02T09:58:49.000Z",
       "firstSeenAt": "2026-09-19T09:26:17.000Z",
       "lastSeenAt": "2026-12-02T13:52:35.820Z",
       "status": "ACTIVE",
@@ -14581,7 +14581,7 @@
       "price": 154000,
       "sqm": 53,
       "rooms": 2,
-      "receivedAt": "2026-12-01T16:39:01.000Z",
+      "receivedAt": "2026-12-02T09:58:49.000Z",
       "firstSeenAt": "2026-12-01T16:39:01.000Z",
       "lastSeenAt": "2026-12-02T13:52:35.820Z",
       "status": "ACTIVE",
@@ -14608,7 +14608,7 @@
       "price": 154000,
       "sqm": 53,
       "rooms": 2,
-      "receivedAt": "2026-12-01T16:44:52.000Z",
+      "receivedAt": "2026-12-02T09:32:47.000Z",
       "firstSeenAt": "2026-12-01T16:44:52.000Z",
       "lastSeenAt": "2026-12-02T13:52:35.820Z",
       "status": "ACTIVE",
@@ -14718,10 +14718,10 @@
     },
     "emailAlerts": {
       "ok": true,
-      "checkedAt": "2026-12-01T16:59:39.000Z",
-      "count": 9,
+      "checkedAt": "2026-12-02T09:58:49.000Z",
+      "count": 5,
       "unresolved": 0,
-      "message": "9 annunci importati o aggiornati da 7 alert Gmail; 0 esclusi o senza dati idonei; 0 non risolti"
+      "message": "5 annunci importati o aggiornati da 2 alert Gmail; 0 esclusi o senza dati idonei; 0 non risolti"
     }
   }
 }

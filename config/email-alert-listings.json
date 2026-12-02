@@ -796,7 +796,7 @@
     "externalId": "33867029",
     "firstSeenAt": "2026-09-04T19:37:15.000Z",
     "id": "idealista-33867029",
-    "lastSeenAt": "2026-09-04T19:37:15.000Z",
+    "lastSeenAt": "2026-12-02T09:58:49.000Z",
     "location": "Bardonecchia",
     "price": 160000,
     "priceHistory": [
@@ -805,12 +805,12 @@
         "price": 160000
       }
     ],
-    "receivedAt": "2026-09-04T19:37:15.000Z",
+    "receivedAt": "2026-12-02T09:58:49.000Z",
     "rooms": 2,
     "source": "Idealista",
     "sourceUrl": "https://www.idealista.it/immobile/33867029/",
     "sqm": 51,
-    "status": "NEW",
+    "status": "ACTIVE",
     "title": "Bilocale in Via G. F. Medail, 56, Bardonecchia"
   },
   {
@@ -1119,7 +1119,7 @@
     "externalId": "36461842",
     "firstSeenAt": "2026-09-08T09:22:50.000Z",
     "id": "idealista-36461842",
-    "lastSeenAt": "2026-09-08T09:22:50.000Z",
+    "lastSeenAt": "2026-12-02T09:58:49.000Z",
     "location": "Bardonecchia",
     "price": 170000,
     "priceHistory": [
@@ -1128,12 +1128,12 @@
         "price": 170000
       }
     ],
-    "receivedAt": "2026-09-08T09:22:50.000Z",
+    "receivedAt": "2026-12-02T09:58:49.000Z",
     "rooms": 5,
     "source": "Idealista",
     "sourceUrl": "https://www.idealista.it/immobile/36461842/",
     "sqm": 95,
-    "status": "NEW",
+    "status": "ACTIVE",
     "title": "Appartamento in Via Susa, Bardonecchia"
   },
   {
@@ -2452,10 +2452,10 @@
     "price": 150000,
     "sqm": 35,
     "rooms": 1,
-    "receivedAt": "2026-09-19T09:26:17.000Z",
+    "receivedAt": "2026-12-02T09:58:49.000Z",
     "firstSeenAt": "2026-09-19T09:26:17.000Z",
-    "lastSeenAt": "2026-09-19T09:26:17.000Z",
-    "status": "NEW",
+    "lastSeenAt": "2026-12-02T09:58:49.000Z",
+    "status": "ACTIVE",
     "priceHistory": [
       {
         "price": 150000,
@@ -6475,10 +6475,10 @@
     "price": 154000,
     "sqm": 53,
     "rooms": 2,
-    "receivedAt": "2026-12-01T16:39:01.000Z",
+    "receivedAt": "2026-12-02T09:58:49.000Z",
     "firstSeenAt": "2026-12-01T16:39:01.000Z",
-    "lastSeenAt": "2026-12-01T16:39:01.000Z",
-    "status": "NEW",
+    "lastSeenAt": "2026-12-02T09:58:49.000Z",
+    "status": "ACTIVE",
     "priceHistory": [
       {
         "price": 154000,
@@ -6496,10 +6496,10 @@
     "price": 154000,
     "sqm": 53,
     "rooms": 2,
-    "receivedAt": "2026-12-01T16:44:52.000Z",
+    "receivedAt": "2026-12-02T09:32:47.000Z",
     "firstSeenAt": "2026-12-01T16:44:52.000Z",
-    "lastSeenAt": "2026-12-01T16:44:52.000Z",
-    "status": "NEW",
+    "lastSeenAt": "2026-12-02T09:32:47.000Z",
+    "status": "ACTIVE",
     "priceHistory": [
       {
         "price": 154000,
