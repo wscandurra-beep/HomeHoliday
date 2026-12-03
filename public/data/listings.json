@@ -3218,11 +3218,13 @@
         }
       ],
       "sqm": 52,
-      "duplicateGroupId": "b0d39b90b2",
+      "duplicateGroupId": "84e62a9203",
       "duplicateSources": [
         "Casa.it",
         "Immobiliare.it",
-        "Immobiliare.it"
+        "Immobiliare.it",
+        "Casa.it",
+        "Idealista"
       ]
     },
     {
@@ -4306,10 +4308,12 @@
           "capturedAt": "2026-11-30T23:24:14.574Z"
         }
       ],
-      "duplicateGroupId": "505fb49ed7",
+      "duplicateGroupId": "d03bb81ff1",
       "duplicateSources": [
         "Immobiliare.it",
-        "Immobiliare.it"
+        "Immobiliare.it",
+        "Casa.it",
+        "Idealista"
       ]
     },
     {
@@ -5192,11 +5196,13 @@
           "capturedAt": "2026-11-30T23:24:14.574Z"
         }
       ],
-      "duplicateGroupId": "b0d39b90b2",
+      "duplicateGroupId": "84e62a9203",
       "duplicateSources": [
         "Casa.it",
         "Immobiliare.it",
-        "Immobiliare.it"
+        "Immobiliare.it",
+        "Casa.it",
+        "Idealista"
       ]
     },
     {
@@ -6567,10 +6573,12 @@
           "capturedAt": "2026-11-30T23:24:14.574Z"
         }
       ],
-      "duplicateGroupId": "505fb49ed7",
+      "duplicateGroupId": "d03bb81ff1",
       "duplicateSources": [
         "Immobiliare.it",
-        "Immobiliare.it"
+        "Immobiliare.it",
+        "Casa.it",
+        "Idealista"
       ]
     },
     {
@@ -9438,7 +9446,7 @@
           "price": 109120
         }
       ],
-      "receivedAt": "2026-10-18T08:51:51.000Z",
+      "receivedAt": "2026-12-03T09:40:08.000Z",
       "rooms": 4,
       "source": "Idealista",
       "sourceUrl": "https://www.idealista.it/immobile/36342437/",
@@ -10036,7 +10044,7 @@
           "price": 195000
         }
       ],
-      "receivedAt": "2026-09-20T09:27:31.000Z",
+      "receivedAt": "2026-12-03T09:40:08.000Z",
       "rooms": 3,
       "source": "Idealista",
       "sourceUrl": "https://www.idealista.it/immobile/36846575/",
@@ -10425,7 +10433,7 @@
       "price": 210000,
       "sqm": 80,
       "rooms": 3,
-      "receivedAt": "2026-09-23T10:02:19.000Z",
+      "receivedAt": "2026-12-03T09:40:08.000Z",
       "firstSeenAt": "2026-09-21T09:48:40.000Z",
       "lastSeenAt": "2026-12-03T16:34:23.872Z",
       "status": "ACTIVE",
@@ -10661,11 +10669,13 @@
           "capturedAt": "2026-09-22T16:10:57.000Z"
         }
       ],
-      "duplicateGroupId": "b0d39b90b2",
+      "duplicateGroupId": "84e62a9203",
       "duplicateSources": [
         "Casa.it",
         "Immobiliare.it",
-        "Immobiliare.it"
+        "Immobiliare.it",
+        "Casa.it",
+        "Idealista"
       ]
     },
     {
@@ -14680,6 +14690,193 @@
         "Idealista",
         "Subito.it"
       ]
+    },
+    {
+      "id": "casa-55365851",
+      "externalId": "55365851",
+      "title": "Appartamento in vendita in Via G. F. Medail 57, Centro, Bardonecchia (TO)",
+      "location": "Bardonecchia",
+      "source": "Casa.it",
+      "sourceUrl": "https://www.casa.it/immobili/55365851/",
+      "price": 170000,
+      "sqm": 50,
+      "rooms": 2,
+      "receivedAt": "2026-12-03T14:51:37.000Z",
+      "firstSeenAt": "2026-12-03T14:51:37.000Z",
+      "lastSeenAt": "2026-12-03T14:51:37.000Z",
+      "status": "NEW",
+      "priceHistory": [
+        {
+          "price": 170000,
+          "capturedAt": "2026-12-03T14:51:37.000Z"
+        }
+      ],
+      "duplicateGroupId": "9ecf8eca36",
+      "duplicateSources": [
+        "Casa.it",
+        "Idealista"
+      ]
+    },
+    {
+      "id": "idealista-37686147",
+      "externalId": "37686147",
+      "title": "Bilocale in Via G. F. Medail, 57, Bardonecchia",
+      "location": "Bardonecchia",
+      "source": "Idealista",
+      "sourceUrl": "https://www.idealista.it/immobile/37686147/",
+      "price": 170000,
+      "sqm": 50,
+      "rooms": 2,
+      "receivedAt": "2026-12-03T15:05:33.000Z",
+      "firstSeenAt": "2026-12-03T15:05:33.000Z",
+      "lastSeenAt": "2026-12-03T15:05:33.000Z",
+      "status": "NEW",
+      "priceHistory": [
+        {
+          "price": 170000,
+          "capturedAt": "2026-12-03T15:05:33.000Z"
+        }
+      ],
+      "duplicateGroupId": "9ecf8eca36",
+      "duplicateSources": [
+        "Casa.it",
+        "Idealista"
+      ]
+    },
+    {
+      "id": "casa-55365850",
+      "externalId": "55365850",
+      "title": "Appartamento in vendita in Via G. F. Medail 102, Centro, Bardonecchia (TO)",
+      "location": "Bardonecchia",
+      "source": "Casa.it",
+      "sourceUrl": "https://www.casa.it/immobili/55365850/",
+      "price": 139000,
+      "sqm": 72,
+      "rooms": 3,
+      "receivedAt": "2026-12-03T14:51:33.000Z",
+      "firstSeenAt": "2026-12-03T14:51:33.000Z",
+      "lastSeenAt": "2026-12-03T14:51:33.000Z",
+      "status": "NEW",
+      "priceHistory": [
+        {
+          "price": 139000,
+          "capturedAt": "2026-12-03T14:51:33.000Z"
+        }
+      ],
+      "duplicateGroupId": "84e62a9203",
+      "duplicateSources": [
+        "Casa.it",
+        "Immobiliare.it",
+        "Immobiliare.it",
+        "Casa.it",
+        "Idealista"
+      ]
+    },
+    {
+      "id": "idealista-37686144",
+      "externalId": "37686144",
+      "title": "Trilocale in Via G. F. Medail, 102, Bardonecchia",
+      "location": "Bardonecchia",
+      "source": "Idealista",
+      "sourceUrl": "https://www.idealista.it/immobile/37686144/",
+      "price": 139000,
+      "sqm": 72,
+      "rooms": 3,
+      "receivedAt": "2026-12-03T15:05:09.000Z",
+      "firstSeenAt": "2026-12-03T15:05:09.000Z",
+      "lastSeenAt": "2026-12-03T15:05:09.000Z",
+      "status": "NEW",
+      "priceHistory": [
+        {
+          "price": 139000,
+          "capturedAt": "2026-12-03T15:05:09.000Z"
+        }
+      ],
+      "duplicateGroupId": "84e62a9203",
+      "duplicateSources": [
+        "Casa.it",
+        "Immobiliare.it",
+        "Immobiliare.it",
+        "Casa.it",
+        "Idealista"
+      ]
+    },
+    {
+      "id": "casa-55365849",
+      "externalId": "55365849",
+      "title": "Appartamento in vendita in Via Cianfuran 5, Gleise, Bardonecchia (TO)",
+      "location": "Bardonecchia",
+      "source": "Casa.it",
+      "sourceUrl": "https://www.casa.it/immobili/55365849/",
+      "price": 215000,
+      "sqm": 53,
+      "rooms": 2,
+      "receivedAt": "2026-12-03T14:51:35.000Z",
+      "firstSeenAt": "2026-12-03T14:51:35.000Z",
+      "lastSeenAt": "2026-12-03T14:51:35.000Z",
+      "status": "NEW",
+      "priceHistory": [
+        {
+          "price": 215000,
+          "capturedAt": "2026-12-03T14:51:35.000Z"
+        }
+      ],
+      "duplicateGroupId": "d03bb81ff1",
+      "duplicateSources": [
+        "Immobiliare.it",
+        "Immobiliare.it",
+        "Casa.it",
+        "Idealista"
+      ]
+    },
+    {
+      "id": "idealista-37686145",
+      "externalId": "37686145",
+      "title": "Bilocale in Via Cianfuran, 5, Bardonecchia",
+      "location": "Bardonecchia",
+      "source": "Idealista",
+      "sourceUrl": "https://www.idealista.it/immobile/37686145/",
+      "price": 215000,
+      "sqm": 53,
+      "rooms": 2,
+      "receivedAt": "2026-12-03T15:05:09.000Z",
+      "firstSeenAt": "2026-12-03T15:05:09.000Z",
+      "lastSeenAt": "2026-12-03T15:05:09.000Z",
+      "status": "NEW",
+      "priceHistory": [
+        {
+          "price": 215000,
+          "capturedAt": "2026-12-03T15:05:09.000Z"
+        }
+      ],
+      "duplicateGroupId": "d03bb81ff1",
+      "duplicateSources": [
+        "Immobiliare.it",
+        "Immobiliare.it",
+        "Casa.it",
+        "Idealista"
+      ]
+    },
+    {
+      "id": "immobiliare-135326529",
+      "externalId": "135326529",
+      "title": "Trilocale via Marco Polo 12, Centro, Bardonecchia",
+      "location": "Bardonecchia",
+      "source": "Immobiliare.it",
+      "sourceUrl": "https://www.immobiliare.it/annunci/135326529/",
+      "price": 260000,
+      "sqm": 85,
+      "rooms": 3,
+      "receivedAt": "2026-12-03T13:18:29.000Z",
+      "firstSeenAt": "2026-12-03T13:18:29.000Z",
+      "lastSeenAt": "2026-12-03T13:18:29.000Z",
+      "status": "NEW",
+      "priceHistory": [
+        {
+          "price": 260000,
+          "capturedAt": "2026-12-03T13:18:29.000Z"
+        }
+      ]
     }
   ],
   "refreshedAt": "2026-12-03T16:34:23.872Z",
@@ -14718,10 +14915,10 @@
     },
     "emailAlerts": {
       "ok": true,
-      "checkedAt": "2026-12-02T09:58:49.000Z",
-      "count": 5,
+      "checkedAt": "2026-12-03T15:05:33.000Z",
+      "count": 10,
       "unresolved": 0,
-      "message": "5 annunci importati o aggiornati da 2 alert Gmail; 0 esclusi o senza dati idonei; 0 non risolti"
+      "message": "10 annunci importati o aggiornati da 10 alert Gmail; 3 esclusi o senza dati idonei; 0 non risolti"
     }
   }
 }
