@@ -55,7 +55,10 @@ export function addressFingerprint(title = '', location = '') {
     .filter((word) => !locationWords.has(word) && !ADDRESS_NOISE.has(word))
     .join(' ');
 
-  return street ? { street, civic: words[civicIndex] } : null;
+  const spacedSuffix = /^\d{1,4}$/.test(words[civicIndex]) && /^[a-z]$/.test(words[civicIndex + 1] ?? '')
+    ? words[civicIndex + 1]
+    : '';
+  return street ? { street, civic: `${words[civicIndex]}${spacedSuffix}` } : null;
 }
 
 function closeEnough(a, b, tolerance) {

@@ -29,6 +29,21 @@ test('normalizes abbreviated and extended street names', () => {
   );
 });
 
+test('normalizes spaced civic suffixes such as 100 B and 100B', () => {
+  const compact = {
+    ...listing('compact', 'Immobiliare.it', 'Trilocale via G. F. Medail 100B, Centro, Bardonecchia', 165000, 60, 3),
+    status: 'ACTIVE'
+  };
+  const spaced = {
+    ...listing('spaced', 'Casa.it', 'Appartamento in vendita in Via G. F. Medail 100 B, Centro, Bardonecchia (TO)', 165000, 60, 3),
+    status: 'NEW'
+  };
+
+  assert.deepEqual(addressFingerprint(compact.title, compact.location), { street: 'medail', civic: '100b' });
+  assert.deepEqual(addressFingerprint(spaced.title, spaced.location), { street: 'medail', civic: '100b' });
+  assert.equal(likelySameProperty(compact, spaced), true);
+});
+
 test('rejects similar listings at different addresses', () => {
   const casa56 = listing('53376120', 'Casa.it', 'Bilocale in Via G. F. Medail 56, Bardonecchia', 160000, 51);
   assert.equal(likelySameProperty(casa56, listing('different', 'Immobiliare.it', 'Bilocale via Campo Principe 56, Bardonecchia', 160000, 51)), false);
