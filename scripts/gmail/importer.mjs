@@ -11,6 +11,10 @@ function latestIso(...values) {
   return values.filter(Boolean).sort().at(-1);
 }
 
+function earliestIso(...values) {
+  return values.filter(Boolean).sort().at(0);
+}
+
 function titleWithBestAddress(primary, secondary, location) {
   const primaryTitle = primary ?? secondary;
   if (!primaryTitle || !secondary) return primaryTitle;
@@ -51,6 +55,7 @@ export function collapseBatchObservations(observations = []) {
     const priority = isDedicatedPriceAlert(observation.subject) ? 1 : 0;
     const previous = selected.get(key);
     const lastSeenAt = latestIso(previous?.listing.lastSeenAt, listing.lastSeenAt);
+    const firstSeenAt = earliestIso(previous?.listing.firstSeenAt, listing.firstSeenAt);
     const shouldReplace = !previous || priority > previous.priority || (
       priority === previous.priority
       && String(listing.receivedAt ?? listing.lastSeenAt ?? '') >= String(previous.listing.receivedAt ?? previous.listing.lastSeenAt ?? '')
@@ -62,6 +67,7 @@ export function collapseBatchObservations(observations = []) {
       listing: {
         ...chosen.listing,
         title: titleWithBestAddress(chosen.listing.title, other?.title, chosen.listing.location ?? other?.location),
+        firstSeenAt,
         lastSeenAt
       }
     });

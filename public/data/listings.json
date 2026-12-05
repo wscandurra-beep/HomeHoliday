@@ -2388,7 +2388,7 @@
           "price": 255000
         }
       ],
-      "receivedAt": "2026-09-04T11:16:53.000Z",
+      "receivedAt": "2026-12-05T09:47:17.000Z",
       "rooms": 3,
       "source": "Casa.it",
       "sourceUrl": "https://www.casa.it/immobili/53441968/",
@@ -14676,9 +14676,9 @@
       "source": "Casa.it",
       "sourceUrl": "https://www.casa.it/immobili/55365851/",
       "price": 170000,
-      "sqm": 50,
+      "sqm": 54,
       "rooms": 2,
-      "receivedAt": "2026-12-04T09:46:00.000Z",
+      "receivedAt": "2026-12-05T09:47:17.000Z",
       "firstSeenAt": "2026-12-03T14:51:37.000Z",
       "lastSeenAt": "2026-12-05T13:20:48.748Z",
       "status": "ACTIVE",
@@ -14786,9 +14786,9 @@
       "source": "Casa.it",
       "sourceUrl": "https://www.casa.it/immobili/55365849/",
       "price": 215000,
-      "sqm": 53,
+      "sqm": 71,
       "rooms": 2,
-      "receivedAt": "2026-12-04T09:46:00.000Z",
+      "receivedAt": "2026-12-05T09:47:17.000Z",
       "firstSeenAt": "2026-12-03T14:51:35.000Z",
       "lastSeenAt": "2026-12-05T13:20:48.748Z",
       "status": "ACTIVE",
@@ -14979,6 +14979,87 @@
         "Idealista",
         "Subito.it"
       ]
+    },
+    {
+      "id": "immobiliare-135377471",
+      "externalId": "135377471",
+      "title": "Appartamento buono stato, secondo piano, Centro, Bardonecchia",
+      "location": "Bardonecchia",
+      "source": "Immobiliare.it",
+      "sourceUrl": "https://www.immobiliare.it/annunci/135377471/",
+      "price": 259000,
+      "sqm": 55,
+      "rooms": 3,
+      "receivedAt": "2026-12-04T17:13:56.000Z",
+      "firstSeenAt": "2026-12-04T17:13:56.000Z",
+      "lastSeenAt": "2026-12-04T17:13:56.000Z",
+      "status": "NEW",
+      "priceHistory": [
+        {
+          "price": 259000,
+          "capturedAt": "2026-12-04T17:13:56.000Z"
+        }
+      ],
+      "duplicateGroupId": "dd37490691",
+      "duplicateSources": [
+        "Immobiliare.it",
+        "Casa.it",
+        "Idealista"
+      ]
+    },
+    {
+      "id": "casa-55383468",
+      "externalId": "55383468",
+      "title": "Appartamento in vendita",
+      "location": "Bardonecchia",
+      "source": "Casa.it",
+      "sourceUrl": "https://www.casa.it/immobili/55383468/",
+      "price": 259000,
+      "sqm": 55,
+      "rooms": 3,
+      "receivedAt": "2026-12-05T09:47:17.000Z",
+      "firstSeenAt": "2026-12-04T17:38:32.000Z",
+      "lastSeenAt": "2026-12-05T09:47:17.000Z",
+      "status": "NEW",
+      "priceHistory": [
+        {
+          "price": 259000,
+          "capturedAt": "2026-12-05T09:47:17.000Z"
+        }
+      ],
+      "duplicateGroupId": "dd37490691",
+      "duplicateSources": [
+        "Immobiliare.it",
+        "Casa.it",
+        "Idealista"
+      ]
+    },
+    {
+      "id": "idealista-37707291",
+      "externalId": "37707291",
+      "title": "Trilocale a Bardonecchia",
+      "location": "Bardonecchia",
+      "source": "Idealista",
+      "sourceUrl": "https://www.idealista.it/immobile/37707291/",
+      "price": 259000,
+      "sqm": 55,
+      "rooms": 3,
+      "receivedAt": "2026-12-05T09:39:39.000Z",
+      "firstSeenAt": "2026-12-04T17:43:44.000Z",
+      "lastSeenAt": "2026-12-05T09:39:39.000Z",
+      "status": "NEW",
+      "priceHistory": [
+        {
+          "price": 259000,
+          "capturedAt": "2026-12-05T09:39:39.000Z"
+        }
+      ],
+      "duplicateGroupId": "dd37490691",
+      "duplicateSources": [
+        "Immobiliare.it",
+        "Casa.it",
+        "Idealista"
+      ]
     }
   ],
   "refreshedAt": "2026-12-05T13:20:48.748Z",
@@ -15017,10 +15098,10 @@
     },
     "emailAlerts": {
       "ok": true,
-      "checkedAt": "2026-12-04T15:47:23.000Z",
-      "count": 10,
+      "checkedAt": "2026-12-05T09:47:17.000Z",
+      "count": 6,
       "unresolved": 0,
-      "message": "10 annunci importati o aggiornati da 7 alert Gmail; 4 esclusi o senza dati idonei; 0 non risolti"
+      "message": "6 annunci importati o aggiornati da 5 alert Gmail; 7 esclusi o senza dati idonei; 0 non risolti"
     }
   }
 }

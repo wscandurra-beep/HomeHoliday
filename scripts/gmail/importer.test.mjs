@@ -124,3 +124,24 @@ test('a price alert keeps the explicit address supplied by a later digest', () =
   assert.equal(collapsed[0].price, priceDrop.price);
   assert.equal(collapsed[0].title, staleDigest.title);
 });
+
+test('same-batch observations preserve the earliest firstSeenAt', () => {
+  const first = {
+    ...oldListing,
+    firstSeenAt: '2026-12-04T17:38:32.000Z',
+    lastSeenAt: '2026-12-04T17:38:32.000Z',
+    receivedAt: '2026-12-04T17:38:32.000Z'
+  };
+  const recap = {
+    ...oldListing,
+    firstSeenAt: '2026-12-05T09:47:17.000Z',
+    lastSeenAt: '2026-12-05T09:47:17.000Z',
+    receivedAt: '2026-12-05T09:47:17.000Z'
+  };
+  const [collapsed] = collapseBatchObservations([
+    { listing: first, subject: 'Un nuovo annuncio' },
+    { listing: recap, subject: 'Riepilogo giornaliero dei nuovi annunci' }
+  ]);
+  assert.equal(collapsed.firstSeenAt, first.firstSeenAt);
+  assert.equal(collapsed.lastSeenAt, recap.lastSeenAt);
+});
