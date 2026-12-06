@@ -571,10 +571,10 @@
     "price": 220000,
     "sqm": 50,
     "rooms": 2,
-    "receivedAt": "2026-09-03T09:39:59.000Z",
+    "receivedAt": "2026-12-06T09:24:22.000Z",
     "firstSeenAt": "2026-09-03T09:39:59.000Z",
-    "lastSeenAt": "2026-09-03T09:39:59.000Z",
-    "status": "NEW",
+    "lastSeenAt": "2026-12-06T09:24:22.000Z",
+    "status": "ACTIVE",
     "priceHistory": [
       {
         "price": 220000,
@@ -1027,7 +1027,7 @@
     "externalId": "35388407",
     "firstSeenAt": "2026-09-07T16:27:01.000Z",
     "id": "idealista-35388407",
-    "lastSeenAt": "2026-11-04T09:21:13.000Z",
+    "lastSeenAt": "2026-12-06T09:24:22.000Z",
     "location": "Bardonecchia",
     "price": 179000,
     "priceHistory": [
@@ -1040,7 +1040,7 @@
         "capturedAt": "2026-11-03T17:13:22.000Z"
       }
     ],
-    "receivedAt": "2026-11-03T17:13:22.000Z",
+    "receivedAt": "2026-12-06T09:24:22.000Z",
     "rooms": 3,
     "source": "Idealista",
     "sourceUrl": "https://www.idealista.it/immobile/35388407/",
@@ -2771,10 +2771,10 @@
     "price": 98000,
     "sqm": 51,
     "rooms": 2,
-    "receivedAt": "2026-09-21T09:08:24.000Z",
+    "receivedAt": "2026-12-06T09:24:22.000Z",
     "firstSeenAt": "2026-09-21T09:08:24.000Z",
-    "lastSeenAt": "2026-09-21T09:08:24.000Z",
-    "status": "NEW",
+    "lastSeenAt": "2026-12-06T09:24:22.000Z",
+    "status": "ACTIVE",
     "priceHistory": [
       {
         "price": 98000,
@@ -6769,10 +6769,10 @@
     "price": 259000,
     "sqm": 55,
     "rooms": 3,
-    "receivedAt": "2026-12-05T09:47:17.000Z",
+    "receivedAt": "2026-12-06T09:09:25.000Z",
     "firstSeenAt": "2026-12-04T17:38:32.000Z",
-    "lastSeenAt": "2026-12-05T09:47:17.000Z",
-    "status": "NEW",
+    "lastSeenAt": "2026-12-06T09:09:25.000Z",
+    "status": "ACTIVE",
     "priceHistory": [
       {
         "price": 259000,
