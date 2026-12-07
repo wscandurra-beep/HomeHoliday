@@ -8162,7 +8162,7 @@
       "price": 190000,
       "sqm": 45,
       "rooms": 2,
-      "receivedAt": "2026-09-03T09:39:59.000Z",
+      "receivedAt": "2026-12-07T09:34:01.000Z",
       "firstSeenAt": "2026-09-03T09:39:59.000Z",
       "lastSeenAt": "2026-12-07T15:22:41.131Z",
       "status": "ACTIVE",
@@ -8383,7 +8383,7 @@
           "price": 198000
         }
       ],
-      "receivedAt": "2026-09-04T19:37:15.000Z",
+      "receivedAt": "2026-12-07T09:34:01.000Z",
       "rooms": 3,
       "source": "Idealista",
       "sourceUrl": "https://www.idealista.it/immobile/34817398/",
@@ -10591,7 +10591,7 @@
       "price": 240000,
       "sqm": 100,
       "rooms": 4,
-      "receivedAt": "2026-09-22T09:41:54.000Z",
+      "receivedAt": "2026-12-07T09:34:01.000Z",
       "firstSeenAt": "2026-09-22T09:41:54.000Z",
       "lastSeenAt": "2026-12-07T15:22:41.131Z",
       "status": "ACTIVE",
@@ -15060,6 +15060,58 @@
         "Idealista",
         "Subito.it"
       ]
+    },
+    {
+      "id": "idealista-37730997",
+      "externalId": "37730997",
+      "title": "Quadrilocale in Via G. Sommeiller, 8 -10, Bardonecchia",
+      "location": "Bardonecchia",
+      "source": "Idealista",
+      "sourceUrl": "https://www.idealista.it/immobile/37730997/",
+      "price": 225000,
+      "sqm": 100,
+      "rooms": 4,
+      "receivedAt": "2026-12-07T11:21:19.000Z",
+      "firstSeenAt": "2026-12-07T11:21:19.000Z",
+      "lastSeenAt": "2026-12-07T11:21:19.000Z",
+      "status": "NEW",
+      "priceHistory": [
+        {
+          "price": 225000,
+          "capturedAt": "2026-12-07T11:21:19.000Z"
+        }
+      ],
+      "duplicateGroupId": "929f462ae8",
+      "duplicateSources": [
+        "Idealista",
+        "Casa.it"
+      ]
+    },
+    {
+      "id": "casa-55397284",
+      "externalId": "55397284",
+      "title": "Appartamento in vendita in Via G. Sommeiller 8-10,",
+      "location": "Bardonecchia",
+      "source": "Casa.it",
+      "sourceUrl": "https://www.casa.it/immobili/55397284/",
+      "price": 225000,
+      "sqm": 100,
+      "rooms": 4,
+      "receivedAt": "2026-12-07T11:22:12.000Z",
+      "firstSeenAt": "2026-12-07T11:22:12.000Z",
+      "lastSeenAt": "2026-12-07T11:22:12.000Z",
+      "status": "NEW",
+      "priceHistory": [
+        {
+          "price": 225000,
+          "capturedAt": "2026-12-07T11:22:12.000Z"
+        }
+      ],
+      "duplicateGroupId": "929f462ae8",
+      "duplicateSources": [
+        "Idealista",
+        "Casa.it"
+      ]
     }
   ],
   "refreshedAt": "2026-12-07T15:22:41.131Z",
@@ -15098,10 +15150,10 @@
     },
     "emailAlerts": {
       "ok": true,
-      "checkedAt": "2026-12-06T09:24:22.000Z",
-      "count": 4,
+      "checkedAt": "2026-12-07T15:22:34.000Z",
+      "count": 5,
       "unresolved": 0,
-      "message": "4 annunci importati o aggiornati da 2 alert Gmail; 0 esclusi o senza dati idonei; 0 non risolti"
+      "message": "5 annunci importati o aggiornati da 5 alert Gmail; 2 esclusi o senza dati idonei; 0 non risolti"
     }
   }
 }
