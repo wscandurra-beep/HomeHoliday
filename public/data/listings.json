@@ -3626,6 +3626,11 @@
           "price": 198000,
           "capturedAt": "2026-12-08T18:27:35.719Z"
         }
+      ],
+      "duplicateGroupId": "216f206fd5",
+      "duplicateSources": [
+        "Immobiliare.it",
+        "Idealista"
       ]
     },
     {
@@ -4542,6 +4547,11 @@
           "price": 115000,
           "capturedAt": "2026-12-08T18:27:35.719Z"
         }
+      ],
+      "duplicateGroupId": "52f7ef13c4",
+      "duplicateSources": [
+        "Immobiliare.it",
+        "Idealista"
       ]
     },
     {
@@ -5113,6 +5123,11 @@
           "price": 230000,
           "capturedAt": "2026-12-08T18:27:35.719Z"
         }
+      ],
+      "duplicateGroupId": "72fbe0d8d0",
+      "duplicateSources": [
+        "Immobiliare.it",
+        "Idealista"
       ]
     },
     {
@@ -6513,9 +6528,296 @@
           "capturedAt": "2026-12-08T18:27:35.719Z"
         }
       ]
+    },
+    {
+      "id": "casa-55401971",
+      "externalId": "55401971",
+      "title": "Appartamento in vendita in Viale della Vittoria,",
+      "location": "Bardonecchia",
+      "source": "Casa.it",
+      "sourceUrl": "https://www.casa.it/immobili/55401971/",
+      "price": 145000,
+      "sqm": 38,
+      "rooms": 2,
+      "receivedAt": "2026-12-09T09:20:34.000Z",
+      "firstSeenAt": "2026-12-08T15:53:27.000Z",
+      "lastSeenAt": "2026-12-09T09:20:34.000Z",
+      "status": "ACTIVE",
+      "priceHistory": [
+        {
+          "price": 145000,
+          "capturedAt": "2026-12-08T15:53:27.000Z"
+        }
+      ]
+    },
+    {
+      "id": "casa-55397284",
+      "externalId": "55397284",
+      "title": "Appartamento in vendita in Via G. Sommeiller 8 -10,",
+      "location": "Bardonecchia",
+      "source": "Casa.it",
+      "sourceUrl": "https://www.casa.it/immobili/55397284/",
+      "price": 225000,
+      "sqm": 100,
+      "rooms": 4,
+      "receivedAt": "2026-12-08T09:35:55.000Z",
+      "firstSeenAt": "2026-12-08T09:35:55.000Z",
+      "lastSeenAt": "2026-12-08T09:35:55.000Z",
+      "status": "NEW",
+      "priceHistory": [
+        {
+          "price": 225000,
+          "capturedAt": "2026-12-08T09:35:55.000Z"
+        }
+      ],
+      "duplicateGroupId": "929f462ae8",
+      "duplicateSources": [
+        "Casa.it",
+        "Idealista"
+      ]
+    },
+    {
+      "id": "idealista-37730997",
+      "externalId": "37730997",
+      "title": "Quadrilocale in Via G. Sommeiller, 8 -10, Bardonecchia",
+      "location": "Bardonecchia",
+      "source": "Idealista",
+      "sourceUrl": "https://www.idealista.it/immobile/37730997/",
+      "price": 225000,
+      "sqm": 100,
+      "rooms": 4,
+      "receivedAt": "2026-12-08T09:24:56.000Z",
+      "firstSeenAt": "2026-12-08T09:24:56.000Z",
+      "lastSeenAt": "2026-12-08T09:24:56.000Z",
+      "status": "NEW",
+      "priceHistory": [
+        {
+          "price": 225000,
+          "capturedAt": "2026-12-08T09:24:56.000Z"
+        }
+      ],
+      "duplicateGroupId": "929f462ae8",
+      "duplicateSources": [
+        "Casa.it",
+        "Idealista"
+      ]
+    },
+    {
+      "id": "idealista-36836723",
+      "externalId": "36836723",
+      "title": "Trilocale in Viale Bramafam, 28, Bardonecchia",
+      "location": "Bardonecchia",
+      "source": "Idealista",
+      "sourceUrl": "https://www.idealista.it/immobile/36836723/",
+      "price": 195000,
+      "sqm": 60,
+      "rooms": 3,
+      "receivedAt": "2026-12-08T09:24:56.000Z",
+      "firstSeenAt": "2026-12-08T09:24:56.000Z",
+      "lastSeenAt": "2026-12-08T09:24:56.000Z",
+      "status": "NEW",
+      "priceHistory": [
+        {
+          "price": 195000,
+          "capturedAt": "2026-12-08T09:24:56.000Z"
+        }
+      ]
+    },
+    {
+      "id": "idealista-31604846",
+      "externalId": "31604846",
+      "title": "Appartamento in Via G. F. Medail, 19, Bardonecchia",
+      "location": "Bardonecchia",
+      "source": "Idealista",
+      "sourceUrl": "https://www.idealista.it/immobile/31604846/",
+      "price": 198000,
+      "sqm": 102,
+      "rooms": 5,
+      "receivedAt": "2026-12-08T09:24:56.000Z",
+      "firstSeenAt": "2026-12-08T09:24:56.000Z",
+      "lastSeenAt": "2026-12-08T09:24:56.000Z",
+      "status": "NEW",
+      "priceHistory": [
+        {
+          "price": 198000,
+          "capturedAt": "2026-12-08T09:24:56.000Z"
+        }
+      ],
+      "duplicateGroupId": "216f206fd5",
+      "duplicateSources": [
+        "Immobiliare.it",
+        "Idealista"
+      ]
+    },
+    {
+      "id": "idealista-34994625",
+      "externalId": "34994625",
+      "title": "Trilocale in Via Giuseppe Verdi, 14, Bardonecchia",
+      "location": "Bardonecchia",
+      "source": "Idealista",
+      "sourceUrl": "https://www.idealista.it/immobile/34994625/",
+      "price": 230000,
+      "sqm": 63,
+      "rooms": 3,
+      "receivedAt": "2026-12-08T09:24:56.000Z",
+      "firstSeenAt": "2026-12-08T09:24:56.000Z",
+      "lastSeenAt": "2026-12-08T09:24:56.000Z",
+      "status": "NEW",
+      "priceHistory": [
+        {
+          "price": 230000,
+          "capturedAt": "2026-12-08T09:24:56.000Z"
+        }
+      ],
+      "duplicateGroupId": "72fbe0d8d0",
+      "duplicateSources": [
+        "Immobiliare.it",
+        "Idealista"
+      ]
+    },
+    {
+      "id": "casa-55407760",
+      "externalId": "55407760",
+      "title": "Appartamento in vendita in Via Marco Polo 12,",
+      "location": "Bardonecchia",
+      "source": "Casa.it",
+      "sourceUrl": "https://www.casa.it/immobili/55407760/",
+      "price": 260000,
+      "sqm": 74,
+      "rooms": 3,
+      "receivedAt": "2026-12-09T12:52:24.000Z",
+      "firstSeenAt": "2026-12-09T12:52:24.000Z",
+      "lastSeenAt": "2026-12-09T12:52:24.000Z",
+      "status": "NEW",
+      "priceHistory": [
+        {
+          "price": 260000,
+          "capturedAt": "2026-12-09T12:52:24.000Z"
+        }
+      ],
+      "duplicateGroupId": "f98b2daedb",
+      "duplicateSources": [
+        "Casa.it",
+        "Idealista"
+      ]
+    },
+    {
+      "id": "idealista-37686957",
+      "externalId": "37686957",
+      "title": "Trilocale in Via Marco Polo, 12, Bardonecchia",
+      "location": "Bardonecchia",
+      "source": "Idealista",
+      "sourceUrl": "https://www.idealista.it/immobile/37686957/",
+      "price": 260000,
+      "sqm": 74,
+      "rooms": 3,
+      "receivedAt": "2026-12-09T11:36:23.000Z",
+      "firstSeenAt": "2026-12-09T11:36:23.000Z",
+      "lastSeenAt": "2026-12-09T11:36:23.000Z",
+      "status": "NEW",
+      "priceHistory": [
+        {
+          "price": 260000,
+          "capturedAt": "2026-12-09T11:36:23.000Z"
+        }
+      ],
+      "duplicateGroupId": "f98b2daedb",
+      "duplicateSources": [
+        "Casa.it",
+        "Idealista"
+      ]
+    },
+    {
+      "id": "idealista-18420496",
+      "externalId": "18420496",
+      "title": "Proprietà rustica in Borgata Horres s.n.c, Bardonecchia",
+      "location": "Bardonecchia",
+      "source": "Idealista",
+      "sourceUrl": "https://www.idealista.it/immobile/18420496/",
+      "price": 130000,
+      "sqm": 190,
+      "rooms": 5,
+      "receivedAt": "2026-12-09T09:30:33.000Z",
+      "firstSeenAt": "2026-09-14T13:29:19.000Z",
+      "lastSeenAt": "2026-12-09T09:30:33.000Z",
+      "status": "ACTIVE",
+      "priceHistory": [
+        {
+          "price": 130000,
+          "capturedAt": "2026-09-14T13:29:19.000Z"
+        }
+      ]
+    },
+    {
+      "id": "idealista-30382380",
+      "externalId": "30382380",
+      "title": "Bilocale in Via Modane s.n.c, Bardonecchia",
+      "location": "Bardonecchia",
+      "source": "Idealista",
+      "sourceUrl": "https://www.idealista.it/immobile/30382380/",
+      "price": 120000,
+      "sqm": 45,
+      "rooms": 2,
+      "receivedAt": "2026-12-09T09:30:33.000Z",
+      "firstSeenAt": "2026-12-09T09:30:33.000Z",
+      "lastSeenAt": "2026-12-09T09:30:33.000Z",
+      "status": "NEW",
+      "priceHistory": [
+        {
+          "price": 120000,
+          "capturedAt": "2026-12-09T09:30:33.000Z"
+        }
+      ]
+    },
+    {
+      "id": "idealista-34889313",
+      "externalId": "34889313",
+      "title": "Monolocale in Viale Bramafam, 37, Bardonecchia",
+      "location": "Bardonecchia",
+      "source": "Idealista",
+      "sourceUrl": "https://www.idealista.it/immobile/34889313/",
+      "price": 115000,
+      "sqm": 42,
+      "rooms": 1,
+      "receivedAt": "2026-12-09T09:30:33.000Z",
+      "firstSeenAt": "2026-09-25T09:56:10.000Z",
+      "lastSeenAt": "2026-12-09T09:30:33.000Z",
+      "status": "ACTIVE",
+      "priceHistory": [
+        {
+          "price": 115000,
+          "capturedAt": "2026-09-25T09:56:10.000Z"
+        }
+      ],
+      "duplicateGroupId": "52f7ef13c4",
+      "duplicateSources": [
+        "Immobiliare.it",
+        "Idealista"
+      ]
+    },
+    {
+      "id": "idealista-37740341",
+      "externalId": "37740341",
+      "title": "Bilocale in Viale della Vittoria, 33, Bardonecchia",
+      "location": "Bardonecchia",
+      "source": "Idealista",
+      "sourceUrl": "https://www.idealista.it/immobile/37740341/",
+      "price": 145000,
+      "sqm": 38,
+      "rooms": 2,
+      "receivedAt": "2026-12-09T08:28:20.000Z",
+      "firstSeenAt": "2026-12-09T08:28:20.000Z",
+      "lastSeenAt": "2026-12-09T08:28:20.000Z",
+      "status": "NEW",
+      "priceHistory": [
+        {
+          "price": 145000,
+          "capturedAt": "2026-12-09T08:28:20.000Z"
+        }
+      ]
     }
   ],
-  "refreshedAt": "2026-12-09T04:47:10.290Z",
+  "refreshedAt": "2026-12-09T12:52:24.000Z",
   "providerStatus": {
     "casa": {
       "ok": false,
@@ -6548,6 +6850,13 @@
       "checkedAt": "2026-12-09T04:47:10.290Z",
       "count": 163,
       "message": "Dati disponibili dal bootstrap"
+    },
+    "emailAlerts": {
+      "ok": true,
+      "checkedAt": "2026-12-09T12:52:24.000Z",
+      "count": 7,
+      "unresolved": 0,
+      "message": "7 annunci importati o aggiornati da 6 alert Gmail; 1 esclusi o senza dati idonei; 0 non risolti"
     }
   }
 }
