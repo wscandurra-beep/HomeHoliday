@@ -652,17 +652,21 @@
     "location": "Bardonecchia",
     "source": "Immobiliare.it",
     "sourceUrl": "https://www.immobiliare.it/annunci/132162388/",
-    "price": 155000,
+    "price": 140000,
     "sqm": 48,
     "rooms": 3,
-    "receivedAt": "2026-09-03T12:23:45.000Z",
+    "receivedAt": "2026-12-10T14:33:29.000Z",
     "firstSeenAt": "2026-09-03T12:23:45.000Z",
-    "lastSeenAt": "2026-09-03T12:23:45.000Z",
-    "status": "NEW",
+    "lastSeenAt": "2026-12-10T14:33:29.000Z",
+    "status": "UPDATED",
     "priceHistory": [
       {
         "price": 155000,
         "capturedAt": "2026-09-03T12:23:45.000Z"
+      },
+      {
+        "price": 140000,
+        "capturedAt": "2026-12-10T14:33:29.000Z"
       }
     ]
   },
@@ -1312,7 +1316,7 @@
     "externalId": "54700261",
     "firstSeenAt": "2026-09-10T11:11:24.000Z",
     "id": "casa-54700261",
-    "lastSeenAt": "2026-09-24T10:50:34.000Z",
+    "lastSeenAt": "2026-12-10T11:06:30.000Z",
     "location": "Bardonecchia",
     "price": 250000,
     "priceHistory": [
@@ -1321,7 +1325,7 @@
         "price": 250000
       }
     ],
-    "receivedAt": "2026-09-24T10:50:34.000Z",
+    "receivedAt": "2026-12-10T11:06:30.000Z",
     "rooms": 3,
     "source": "Casa.it",
     "sourceUrl": "https://www.casa.it/immobili/54700261/",
@@ -4423,17 +4427,21 @@
     "location": "Bardonecchia",
     "source": "Idealista",
     "sourceUrl": "https://www.idealista.it/immobile/36694623/",
-    "price": 155000,
+    "price": 140000,
     "sqm": 48,
     "rooms": 3,
-    "receivedAt": "2026-10-09T09:05:08.000Z",
+    "receivedAt": "2026-12-10T12:29:43.000Z",
     "firstSeenAt": "2026-10-07T12:45:15.000Z",
-    "lastSeenAt": "2026-10-09T09:05:08.000Z",
-    "status": "ACTIVE",
+    "lastSeenAt": "2026-12-10T12:29:43.000Z",
+    "status": "UPDATED",
     "priceHistory": [
       {
         "price": 155000,
         "capturedAt": "2026-10-07T12:45:15.000Z"
+      },
+      {
+        "price": 140000,
+        "capturedAt": "2026-12-10T12:29:43.000Z"
       }
     ]
   },
@@ -6286,9 +6294,9 @@
     "price": 205000,
     "sqm": 61,
     "rooms": 2,
-    "receivedAt": "2026-11-17T11:41:30.000Z",
+    "receivedAt": "2026-12-10T11:06:30.000Z",
     "firstSeenAt": "2026-11-16T14:40:50.000Z",
-    "lastSeenAt": "2026-11-17T11:41:30.000Z",
+    "lastSeenAt": "2026-12-10T11:06:30.000Z",
     "status": "ACTIVE",
     "priceHistory": [
       {
@@ -6349,9 +6357,9 @@
     "price": 210000,
     "sqm": 78,
     "rooms": 3,
-    "receivedAt": "2026-11-30T10:00:00.000Z",
+    "receivedAt": "2026-12-10T10:06:41.000Z",
     "firstSeenAt": "2026-11-29T08:00:38.000Z",
-    "lastSeenAt": "2026-11-30T10:00:00.000Z",
+    "lastSeenAt": "2026-12-10T10:06:41.000Z",
     "status": "ACTIVE",
     "priceHistory": [
       {
@@ -6496,9 +6504,9 @@
     "price": 154000,
     "sqm": 53,
     "rooms": 2,
-    "receivedAt": "2026-12-02T09:32:47.000Z",
+    "receivedAt": "2026-12-10T11:06:30.000Z",
     "firstSeenAt": "2026-12-01T16:44:52.000Z",
-    "lastSeenAt": "2026-12-02T09:32:47.000Z",
+    "lastSeenAt": "2026-12-10T11:06:30.000Z",
     "status": "ACTIVE",
     "priceHistory": [
       {
@@ -6636,16 +6644,16 @@
   {
     "id": "idealista-37686145",
     "externalId": "37686145",
-    "title": "Bilocale in Via Cianfuran, 5, Bardonecchia",
+    "title": "Appartamento su due piani in Via Cianfuran, 5, Bardonecchia",
     "location": "Bardonecchia",
     "source": "Idealista",
     "sourceUrl": "https://www.idealista.it/immobile/37686145/",
     "price": 215000,
-    "sqm": 53,
+    "sqm": 71,
     "rooms": 2,
-    "receivedAt": "2026-12-04T09:39:13.000Z",
+    "receivedAt": "2026-12-10T10:06:41.000Z",
     "firstSeenAt": "2026-12-03T15:05:09.000Z",
-    "lastSeenAt": "2026-12-04T09:39:13.000Z",
+    "lastSeenAt": "2026-12-10T10:06:41.000Z",
     "status": "ACTIVE",
     "priceHistory": [
       {
@@ -6874,10 +6882,10 @@
     "price": 260000,
     "sqm": 74,
     "rooms": 3,
-    "receivedAt": "2026-12-09T12:52:24.000Z",
+    "receivedAt": "2026-12-10T11:06:30.000Z",
     "firstSeenAt": "2026-12-09T12:52:24.000Z",
-    "lastSeenAt": "2026-12-09T12:52:24.000Z",
-    "status": "NEW",
+    "lastSeenAt": "2026-12-10T11:06:30.000Z",
+    "status": "ACTIVE",
     "priceHistory": [
       {
         "price": 260000,
@@ -6895,10 +6903,10 @@
     "price": 260000,
     "sqm": 74,
     "rooms": 3,
-    "receivedAt": "2026-12-09T11:36:23.000Z",
+    "receivedAt": "2026-12-10T10:06:41.000Z",
     "firstSeenAt": "2026-12-09T11:36:23.000Z",
-    "lastSeenAt": "2026-12-09T11:36:23.000Z",
-    "status": "NEW",
+    "lastSeenAt": "2026-12-10T10:06:41.000Z",
+    "status": "ACTIVE",
     "priceHistory": [
       {
         "price": 260000,
@@ -6937,10 +6945,10 @@
     "price": 145000,
     "sqm": 38,
     "rooms": 2,
-    "receivedAt": "2026-12-09T08:28:20.000Z",
+    "receivedAt": "2026-12-10T10:06:41.000Z",
     "firstSeenAt": "2026-12-09T08:28:20.000Z",
-    "lastSeenAt": "2026-12-09T08:28:20.000Z",
-    "status": "NEW",
+    "lastSeenAt": "2026-12-10T10:06:41.000Z",
+    "status": "ACTIVE",
     "priceHistory": [
       {
         "price": 145000,
