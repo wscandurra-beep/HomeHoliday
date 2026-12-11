@@ -4430,9 +4430,9 @@
     "price": 140000,
     "sqm": 48,
     "rooms": 3,
-    "receivedAt": "2026-12-10T12:29:43.000Z",
+    "receivedAt": "2026-12-11T09:45:58.000Z",
     "firstSeenAt": "2026-10-07T12:45:15.000Z",
-    "lastSeenAt": "2026-12-10T12:29:43.000Z",
+    "lastSeenAt": "2026-12-11T09:45:58.000Z",
     "status": "UPDATED",
     "priceHistory": [
       {
@@ -4452,17 +4452,21 @@
     "location": "Bardonecchia",
     "source": "Casa.it",
     "sourceUrl": "https://www.casa.it/immobili/54923940/",
-    "price": 155000,
+    "price": 140000,
     "sqm": 48,
     "rooms": 3,
-    "receivedAt": "2026-10-08T10:43:14.000Z",
+    "receivedAt": "2026-12-11T09:59:55.000Z",
     "firstSeenAt": "2026-10-07T15:14:47.000Z",
-    "lastSeenAt": "2026-10-08T10:43:14.000Z",
-    "status": "ACTIVE",
+    "lastSeenAt": "2026-12-11T09:59:55.000Z",
+    "status": "UPDATED",
     "priceHistory": [
       {
         "price": 155000,
         "capturedAt": "2026-10-07T15:14:47.000Z"
+      },
+      {
+        "price": 140000,
+        "capturedAt": "2026-12-11T09:59:55.000Z"
       }
     ]
   },
@@ -6483,9 +6487,9 @@
     "price": 154000,
     "sqm": 53,
     "rooms": 2,
-    "receivedAt": "2026-12-02T09:58:49.000Z",
+    "receivedAt": "2026-12-11T09:45:58.000Z",
     "firstSeenAt": "2026-12-01T16:39:01.000Z",
-    "lastSeenAt": "2026-12-02T09:58:49.000Z",
+    "lastSeenAt": "2026-12-11T09:45:58.000Z",
     "status": "ACTIVE",
     "priceHistory": [
       {
@@ -6953,6 +6957,69 @@
       {
         "price": 145000,
         "capturedAt": "2026-12-09T08:28:20.000Z"
+      }
+    ]
+  },
+  {
+    "id": "casa-55423535",
+    "externalId": "55423535",
+    "title": "Appartamento in vendita Les Arnauds, Bardonecchia (TO)",
+    "location": "Bardonecchia",
+    "source": "Casa.it",
+    "sourceUrl": "https://www.casa.it/immobili/55423535/",
+    "price": 215000,
+    "sqm": 110,
+    "rooms": 4,
+    "receivedAt": "2026-12-11T09:59:55.000Z",
+    "firstSeenAt": "2026-12-11T08:35:34.000Z",
+    "lastSeenAt": "2026-12-11T09:59:55.000Z",
+    "status": "NEW",
+    "priceHistory": [
+      {
+        "price": 215000,
+        "capturedAt": "2026-12-11T09:59:55.000Z"
+      }
+    ]
+  },
+  {
+    "id": "idealista-37772683",
+    "externalId": "37772683",
+    "title": "Quadrilocale a Bardonecchia",
+    "location": "Bardonecchia",
+    "source": "Idealista",
+    "sourceUrl": "https://www.idealista.it/immobile/37772683/",
+    "price": 215000,
+    "sqm": 110,
+    "rooms": 4,
+    "receivedAt": "2026-12-11T08:31:34.000Z",
+    "firstSeenAt": "2026-12-11T08:31:34.000Z",
+    "lastSeenAt": "2026-12-11T08:31:34.000Z",
+    "status": "NEW",
+    "priceHistory": [
+      {
+        "price": 215000,
+        "capturedAt": "2026-12-11T08:31:34.000Z"
+      }
+    ]
+  },
+  {
+    "id": "immobiliare-135562169",
+    "externalId": "135562169",
+    "title": "Appartamento buono stato, quarto piano, Bardonecchia",
+    "location": "Bardonecchia",
+    "source": "Immobiliare.it",
+    "sourceUrl": "https://www.immobiliare.it/annunci/135562169/",
+    "price": 215000,
+    "sqm": 110,
+    "rooms": 4,
+    "receivedAt": "2026-12-11T08:23:21.000Z",
+    "firstSeenAt": "2026-12-11T08:23:21.000Z",
+    "lastSeenAt": "2026-12-11T08:23:21.000Z",
+    "status": "NEW",
+    "priceHistory": [
+      {
+        "price": 215000,
+        "capturedAt": "2026-12-11T08:23:21.000Z"
       }
     ]
   }
