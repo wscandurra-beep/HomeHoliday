@@ -2381,7 +2381,8 @@
       "duplicateSources": [
         "Casa.it",
         "Immobiliare.it",
-        "Idealista"
+        "Idealista",
+        "Immobiliare.it"
       ]
     },
     {
@@ -6411,7 +6412,8 @@
       "duplicateSources": [
         "Casa.it",
         "Immobiliare.it",
-        "Idealista"
+        "Idealista",
+        "Immobiliare.it"
       ]
     },
     {
@@ -8854,7 +8856,8 @@
       "duplicateSources": [
         "Casa.it",
         "Immobiliare.it",
-        "Idealista"
+        "Idealista",
+        "Immobiliare.it"
       ]
     },
     {
@@ -11904,7 +11907,7 @@
       "price": 208000,
       "sqm": 59,
       "rooms": 2,
-      "receivedAt": "2026-11-26T09:22:54.000Z",
+      "receivedAt": "2026-12-12T09:34:11.000Z",
       "firstSeenAt": "2026-10-05T11:05:46.000Z",
       "lastSeenAt": "2026-12-12T14:48:32.796Z",
       "status": "ACTIVE",
@@ -15018,7 +15021,7 @@
       "price": 225000,
       "sqm": 100,
       "rooms": 4,
-      "receivedAt": "2026-12-08T09:24:56.000Z",
+      "receivedAt": "2026-12-12T09:34:11.000Z",
       "firstSeenAt": "2026-12-08T09:24:56.000Z",
       "lastSeenAt": "2026-12-12T14:48:32.796Z",
       "status": "ACTIVE",
@@ -15187,7 +15190,7 @@
       "price": 215000,
       "sqm": 110,
       "rooms": 4,
-      "receivedAt": "2026-12-11T09:59:55.000Z",
+      "receivedAt": "2026-12-12T09:32:28.000Z",
       "firstSeenAt": "2026-12-11T08:35:34.000Z",
       "lastSeenAt": "2026-12-12T14:48:32.796Z",
       "status": "ACTIVE",
@@ -15214,7 +15217,7 @@
       "price": 215000,
       "sqm": 110,
       "rooms": 4,
-      "receivedAt": "2026-12-11T08:31:34.000Z",
+      "receivedAt": "2026-12-12T09:34:11.000Z",
       "firstSeenAt": "2026-12-11T08:31:34.000Z",
       "lastSeenAt": "2026-12-12T14:48:32.796Z",
       "status": "ACTIVE",
@@ -15299,6 +15302,34 @@
           "capturedAt": "2026-12-08T18:27:35.719Z"
         }
       ]
+    },
+    {
+      "id": "immobiliare-135580541",
+      "externalId": "135580541",
+      "title": "Trilocale via Montenero 16, Centro, Bardonecchia",
+      "location": "Bardonecchia",
+      "source": "Immobiliare.it",
+      "sourceUrl": "https://www.immobiliare.it/annunci/135580541/",
+      "price": 210000,
+      "sqm": 82,
+      "rooms": 3,
+      "receivedAt": "2026-12-11T17:42:42.000Z",
+      "firstSeenAt": "2026-12-11T17:42:42.000Z",
+      "lastSeenAt": "2026-12-11T17:42:42.000Z",
+      "status": "NEW",
+      "priceHistory": [
+        {
+          "price": 210000,
+          "capturedAt": "2026-12-11T17:42:42.000Z"
+        }
+      ],
+      "duplicateGroupId": "eb2850c042",
+      "duplicateSources": [
+        "Casa.it",
+        "Immobiliare.it",
+        "Idealista",
+        "Immobiliare.it"
+      ]
     }
   ],
   "refreshedAt": "2026-12-12T14:48:32.796Z",
@@ -15337,10 +15368,10 @@
     },
     "emailAlerts": {
       "ok": true,
-      "checkedAt": "2026-12-11T09:59:55.000Z",
-      "count": 6,
+      "checkedAt": "2026-12-12T09:34:11.000Z",
+      "count": 5,
       "unresolved": 0,
-      "message": "6 annunci importati o aggiornati da 5 alert Gmail; 2 esclusi o senza dati idonei; 0 non risolti"
+      "message": "5 annunci importati o aggiornati da 3 alert Gmail; 2 esclusi o senza dati idonei; 0 non risolti"
     }
   }
 }
