@@ -4174,9 +4174,9 @@
     "price": 208000,
     "sqm": 59,
     "rooms": 2,
-    "receivedAt": "2026-11-26T09:22:54.000Z",
+    "receivedAt": "2026-12-12T09:34:11.000Z",
     "firstSeenAt": "2026-10-05T11:05:46.000Z",
-    "lastSeenAt": "2026-11-26T09:22:54.000Z",
+    "lastSeenAt": "2026-12-12T09:34:11.000Z",
     "status": "ACTIVE",
     "priceHistory": [
       {
@@ -6823,9 +6823,9 @@
     "price": 225000,
     "sqm": 100,
     "rooms": 4,
-    "receivedAt": "2026-12-08T09:24:56.000Z",
+    "receivedAt": "2026-12-12T09:34:11.000Z",
     "firstSeenAt": "2026-12-07T11:21:19.000Z",
-    "lastSeenAt": "2026-12-08T09:24:56.000Z",
+    "lastSeenAt": "2026-12-12T09:34:11.000Z",
     "status": "ACTIVE",
     "priceHistory": [
       {
@@ -6970,10 +6970,10 @@
     "price": 215000,
     "sqm": 110,
     "rooms": 4,
-    "receivedAt": "2026-12-11T09:59:55.000Z",
+    "receivedAt": "2026-12-12T09:32:28.000Z",
     "firstSeenAt": "2026-12-11T08:35:34.000Z",
-    "lastSeenAt": "2026-12-11T09:59:55.000Z",
-    "status": "NEW",
+    "lastSeenAt": "2026-12-12T09:32:28.000Z",
+    "status": "ACTIVE",
     "priceHistory": [
       {
         "price": 215000,
@@ -6991,10 +6991,10 @@
     "price": 215000,
     "sqm": 110,
     "rooms": 4,
-    "receivedAt": "2026-12-11T08:31:34.000Z",
+    "receivedAt": "2026-12-12T09:34:11.000Z",
     "firstSeenAt": "2026-12-11T08:31:34.000Z",
-    "lastSeenAt": "2026-12-11T08:31:34.000Z",
-    "status": "NEW",
+    "lastSeenAt": "2026-12-12T09:34:11.000Z",
+    "status": "ACTIVE",
     "priceHistory": [
       {
         "price": 215000,
@@ -7020,6 +7020,27 @@
       {
         "price": 215000,
         "capturedAt": "2026-12-11T08:23:21.000Z"
+      }
+    ]
+  },
+  {
+    "id": "immobiliare-135580541",
+    "externalId": "135580541",
+    "title": "Trilocale via Montenero 16, Centro, Bardonecchia",
+    "location": "Bardonecchia",
+    "source": "Immobiliare.it",
+    "sourceUrl": "https://www.immobiliare.it/annunci/135580541/",
+    "price": 210000,
+    "sqm": 82,
+    "rooms": 3,
+    "receivedAt": "2026-12-11T17:42:42.000Z",
+    "firstSeenAt": "2026-12-11T17:42:42.000Z",
+    "lastSeenAt": "2026-12-11T17:42:42.000Z",
+    "status": "NEW",
+    "priceHistory": [
+      {
+        "price": 210000,
+        "capturedAt": "2026-12-11T17:42:42.000Z"
       }
     ]
   }
