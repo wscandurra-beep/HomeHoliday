@@ -2377,12 +2377,14 @@
       ],
       "sqm": 88,
       "receivedAt": "2026-09-16T11:18:49.000Z",
-      "duplicateGroupId": "1792e17970",
+      "duplicateGroupId": "0e0cefe35f",
       "duplicateSources": [
         "Casa.it",
         "Immobiliare.it",
         "Idealista",
-        "Immobiliare.it"
+        "Immobiliare.it",
+        "Idealista",
+        "Casa.it"
       ]
     },
     {
@@ -6408,12 +6410,14 @@
           "capturedAt": "2026-12-08T18:27:35.719Z"
         }
       ],
-      "duplicateGroupId": "1792e17970",
+      "duplicateGroupId": "0e0cefe35f",
       "duplicateSources": [
         "Casa.it",
         "Immobiliare.it",
         "Idealista",
-        "Immobiliare.it"
+        "Immobiliare.it",
+        "Idealista",
+        "Casa.it"
       ]
     },
     {
@@ -8852,12 +8856,14 @@
       "sqm": 88,
       "status": "ACTIVE",
       "title": "Trilocale in Via Montenero, 16, Bardonecchia",
-      "duplicateGroupId": "1792e17970",
+      "duplicateGroupId": "0e0cefe35f",
       "duplicateSources": [
         "Casa.it",
         "Immobiliare.it",
         "Idealista",
-        "Immobiliare.it"
+        "Immobiliare.it",
+        "Idealista",
+        "Casa.it"
       ]
     },
     {
@@ -15217,9 +15223,9 @@
       "price": 215000,
       "sqm": 110,
       "rooms": 4,
-      "receivedAt": "2026-12-12T09:34:11.000Z",
+      "receivedAt": "2026-12-13T09:26:42.000Z",
       "firstSeenAt": "2026-12-11T08:31:34.000Z",
-      "lastSeenAt": "2026-12-13T06:25:33.013Z",
+      "lastSeenAt": "2026-12-13T09:26:42.000Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -15281,12 +15287,14 @@
           "capturedAt": "2026-12-11T17:42:42.000Z"
         }
       ],
-      "duplicateGroupId": "1792e17970",
+      "duplicateGroupId": "0e0cefe35f",
       "duplicateSources": [
         "Casa.it",
         "Immobiliare.it",
         "Idealista",
-        "Immobiliare.it"
+        "Immobiliare.it",
+        "Idealista",
+        "Casa.it"
       ]
     },
     {
@@ -15330,9 +15338,69 @@
           "capturedAt": "2026-12-08T18:27:35.719Z"
         }
       ]
+    },
+    {
+      "id": "idealista-37790422",
+      "externalId": "37790422",
+      "title": "Trilocale in Via Montenero, 16, Bardonecchia",
+      "location": "Bardonecchia",
+      "source": "Idealista",
+      "sourceUrl": "https://www.idealista.it/immobile/37790422/",
+      "price": 210000,
+      "sqm": 88,
+      "rooms": 3,
+      "receivedAt": "2026-12-13T09:26:42.000Z",
+      "firstSeenAt": "2026-12-12T17:01:35.000Z",
+      "lastSeenAt": "2026-12-13T09:26:42.000Z",
+      "status": "NEW",
+      "priceHistory": [
+        {
+          "price": 210000,
+          "capturedAt": "2026-12-13T09:26:42.000Z"
+        }
+      ],
+      "duplicateGroupId": "0e0cefe35f",
+      "duplicateSources": [
+        "Casa.it",
+        "Immobiliare.it",
+        "Idealista",
+        "Immobiliare.it",
+        "Idealista",
+        "Casa.it"
+      ]
+    },
+    {
+      "id": "casa-55435716",
+      "externalId": "55435716",
+      "title": "Appartamento in vendita in Via Montenero 16, Centro, Bardonecchia (TO)",
+      "location": "Bardonecchia",
+      "source": "Casa.it",
+      "sourceUrl": "https://www.casa.it/immobili/55435716/",
+      "price": 210000,
+      "sqm": 88,
+      "rooms": 3,
+      "receivedAt": "2026-12-13T09:19:45.000Z",
+      "firstSeenAt": "2026-12-12T17:03:11.000Z",
+      "lastSeenAt": "2026-12-13T09:19:45.000Z",
+      "status": "NEW",
+      "priceHistory": [
+        {
+          "price": 210000,
+          "capturedAt": "2026-12-13T09:19:45.000Z"
+        }
+      ],
+      "duplicateGroupId": "0e0cefe35f",
+      "duplicateSources": [
+        "Casa.it",
+        "Immobiliare.it",
+        "Idealista",
+        "Immobiliare.it",
+        "Idealista",
+        "Casa.it"
+      ]
     }
   ],
-  "refreshedAt": "2026-12-13T06:25:33.013Z",
+  "refreshedAt": "2026-12-13T09:26:42.000Z",
   "providerStatus": {
     "casa": {
       "ok": false,
@@ -15368,10 +15436,10 @@
     },
     "emailAlerts": {
       "ok": true,
-      "checkedAt": "2026-12-12T09:34:11.000Z",
-      "count": 5,
+      "checkedAt": "2026-12-13T09:26:42.000Z",
+      "count": 3,
       "unresolved": 0,
-      "message": "5 annunci importati o aggiornati da 3 alert Gmail; 2 esclusi o senza dati idonei; 0 non risolti"
+      "message": "3 annunci importati o aggiornati da 4 alert Gmail; 0 esclusi o senza dati idonei; 0 non risolti"
     }
   }
 }
