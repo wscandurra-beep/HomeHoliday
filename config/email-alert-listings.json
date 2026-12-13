@@ -6991,9 +6991,9 @@
     "price": 215000,
     "sqm": 110,
     "rooms": 4,
-    "receivedAt": "2026-12-12T09:34:11.000Z",
+    "receivedAt": "2026-12-13T09:26:42.000Z",
     "firstSeenAt": "2026-12-11T08:31:34.000Z",
-    "lastSeenAt": "2026-12-12T09:34:11.000Z",
+    "lastSeenAt": "2026-12-13T09:26:42.000Z",
     "status": "ACTIVE",
     "priceHistory": [
       {
@@ -7041,6 +7041,48 @@
       {
         "price": 210000,
         "capturedAt": "2026-12-11T17:42:42.000Z"
+      }
+    ]
+  },
+  {
+    "id": "idealista-37790422",
+    "externalId": "37790422",
+    "title": "Trilocale in Via Montenero, 16, Bardonecchia",
+    "location": "Bardonecchia",
+    "source": "Idealista",
+    "sourceUrl": "https://www.idealista.it/immobile/37790422/",
+    "price": 210000,
+    "sqm": 88,
+    "rooms": 3,
+    "receivedAt": "2026-12-13T09:26:42.000Z",
+    "firstSeenAt": "2026-12-12T17:01:35.000Z",
+    "lastSeenAt": "2026-12-13T09:26:42.000Z",
+    "status": "NEW",
+    "priceHistory": [
+      {
+        "price": 210000,
+        "capturedAt": "2026-12-13T09:26:42.000Z"
+      }
+    ]
+  },
+  {
+    "id": "casa-55435716",
+    "externalId": "55435716",
+    "title": "Appartamento in vendita in Via Montenero 16, Centro, Bardonecchia (TO)",
+    "location": "Bardonecchia",
+    "source": "Casa.it",
+    "sourceUrl": "https://www.casa.it/immobili/55435716/",
+    "price": 210000,
+    "sqm": 88,
+    "rooms": 3,
+    "receivedAt": "2026-12-13T09:19:45.000Z",
+    "firstSeenAt": "2026-12-12T17:03:11.000Z",
+    "lastSeenAt": "2026-12-13T09:19:45.000Z",
+    "status": "NEW",
+    "priceHistory": [
+      {
+        "price": 210000,
+        "capturedAt": "2026-12-13T09:19:45.000Z"
       }
     ]
   }
