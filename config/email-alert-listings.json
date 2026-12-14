@@ -6569,11 +6569,11 @@
     "source": "Idealista",
     "sourceUrl": "https://www.idealista.it/immobile/37686147/",
     "price": 170000,
-    "sqm": 50,
+    "sqm": 54,
     "rooms": 2,
-    "receivedAt": "2026-12-04T09:39:13.000Z",
+    "receivedAt": "2026-12-14T09:34:42.000Z",
     "firstSeenAt": "2026-12-03T15:05:33.000Z",
-    "lastSeenAt": "2026-12-04T09:39:13.000Z",
+    "lastSeenAt": "2026-12-14T09:34:42.000Z",
     "status": "ACTIVE",
     "priceHistory": [
       {
@@ -6802,10 +6802,10 @@
     "price": 259000,
     "sqm": 55,
     "rooms": 3,
-    "receivedAt": "2026-12-05T09:39:39.000Z",
+    "receivedAt": "2026-12-14T09:34:42.000Z",
     "firstSeenAt": "2026-12-04T17:43:44.000Z",
-    "lastSeenAt": "2026-12-05T09:39:39.000Z",
-    "status": "NEW",
+    "lastSeenAt": "2026-12-14T09:34:42.000Z",
+    "status": "ACTIVE",
     "priceHistory": [
       {
         "price": 259000,
@@ -6907,9 +6907,9 @@
     "price": 260000,
     "sqm": 74,
     "rooms": 3,
-    "receivedAt": "2026-12-10T10:06:41.000Z",
+    "receivedAt": "2026-12-14T09:34:42.000Z",
     "firstSeenAt": "2026-12-09T11:36:23.000Z",
-    "lastSeenAt": "2026-12-10T10:06:41.000Z",
+    "lastSeenAt": "2026-12-14T09:34:42.000Z",
     "status": "ACTIVE",
     "priceHistory": [
       {
@@ -7083,6 +7083,27 @@
       {
         "price": 210000,
         "capturedAt": "2026-12-13T09:19:45.000Z"
+      }
+    ]
+  },
+  {
+    "id": "casa-49300397",
+    "externalId": "49300397",
+    "title": "Appartamento in vendita in Via Giuseppe Verdi 23, Centro, Bardonecchia (TO)",
+    "location": "Bardonecchia",
+    "source": "Casa.it",
+    "sourceUrl": "https://www.casa.it/immobili/49300397/",
+    "price": 169000,
+    "sqm": 48,
+    "rooms": 2,
+    "receivedAt": "2026-12-14T09:29:00.000Z",
+    "firstSeenAt": "2026-12-14T09:29:00.000Z",
+    "lastSeenAt": "2026-12-14T09:29:00.000Z",
+    "status": "NEW",
+    "priceHistory": [
+      {
+        "price": 169000,
+        "capturedAt": "2026-12-14T09:29:00.000Z"
       }
     ]
   }
