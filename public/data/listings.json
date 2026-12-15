@@ -11258,7 +11258,7 @@
       "status": "ACTIVE",
       "firstSeenAt": "2026-09-25T09:56:10.000Z",
       "lastSeenAt": "2026-12-15T11:26:59.396Z",
-      "receivedAt": "2026-09-25T09:56:10.000Z",
+      "receivedAt": "2026-12-15T09:37:36.000Z",
       "priceHistory": [
         {
           "price": 109000,
@@ -11665,7 +11665,7 @@
       "price": 70000,
       "sqm": 28,
       "rooms": 1,
-      "receivedAt": "2026-09-30T10:08:56.000Z",
+      "receivedAt": "2026-12-15T09:37:36.000Z",
       "firstSeenAt": "2026-09-30T10:08:56.000Z",
       "lastSeenAt": "2026-12-15T11:26:59.396Z",
       "status": "ACTIVE",
@@ -15363,7 +15363,7 @@
       "price": 210000,
       "sqm": 88,
       "rooms": 3,
-      "receivedAt": "2026-12-13T09:26:42.000Z",
+      "receivedAt": "2026-12-15T09:37:36.000Z",
       "firstSeenAt": "2026-12-12T17:01:35.000Z",
       "lastSeenAt": "2026-12-15T11:26:59.396Z",
       "status": "ACTIVE",
@@ -15471,10 +15471,10 @@
     },
     "emailAlerts": {
       "ok": true,
-      "checkedAt": "2026-12-14T09:34:42.000Z",
-      "count": 4,
+      "checkedAt": "2026-12-15T09:37:36.000Z",
+      "count": 3,
       "unresolved": 0,
-      "message": "4 annunci importati o aggiornati da 3 alert Gmail; 2 esclusi o senza dati idonei; 0 non risolti"
+      "message": "3 annunci importati o aggiornati da 1 alert Gmail; 0 esclusi o senza dati idonei; 0 non risolti"
     }
   }
 }
