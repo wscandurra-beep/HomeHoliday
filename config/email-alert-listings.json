@@ -3541,10 +3541,10 @@
     "sellerType": "Agenzia",
     "source": "Idealista",
     "sourceUrl": "https://www.idealista.it/immobile/34656166/",
-    "status": "NEW",
+    "status": "ACTIVE",
     "firstSeenAt": "2026-09-25T09:56:10.000Z",
-    "lastSeenAt": "2026-09-25T09:56:10.000Z",
-    "receivedAt": "2026-09-25T09:56:10.000Z",
+    "lastSeenAt": "2026-12-15T09:37:36.000Z",
+    "receivedAt": "2026-12-15T09:37:36.000Z",
     "priceHistory": [
       {
         "price": 109000,
@@ -3860,10 +3860,10 @@
     "price": 70000,
     "sqm": 28,
     "rooms": 1,
-    "receivedAt": "2026-09-30T10:08:56.000Z",
+    "receivedAt": "2026-12-15T09:37:36.000Z",
     "firstSeenAt": "2026-09-30T10:08:56.000Z",
-    "lastSeenAt": "2026-09-30T10:08:56.000Z",
-    "status": "NEW",
+    "lastSeenAt": "2026-12-15T09:37:36.000Z",
+    "status": "ACTIVE",
     "priceHistory": [
       {
         "price": 70000,
@@ -7054,10 +7054,10 @@
     "price": 210000,
     "sqm": 88,
     "rooms": 3,
-    "receivedAt": "2026-12-13T09:26:42.000Z",
+    "receivedAt": "2026-12-15T09:37:36.000Z",
     "firstSeenAt": "2026-12-12T17:01:35.000Z",
-    "lastSeenAt": "2026-12-13T09:26:42.000Z",
-    "status": "NEW",
+    "lastSeenAt": "2026-12-15T09:37:36.000Z",
+    "status": "ACTIVE",
     "priceHistory": [
       {
         "price": 210000,
