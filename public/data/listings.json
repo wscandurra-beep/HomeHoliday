@@ -7,13 +7,13 @@
       "location": "Bardonecchia",
       "price": 134000,
       "firstSeenAt": "2026-12-19T05:13:49.554Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "sellerType": "Agenzia",
       "source": "Subito.it",
       "sourceUrl": "https://www.subito.it/appartamenti/2-locali-a-bardonecchia-torino-672447336.htm",
       "sqm": 40,
       "rooms": 2,
-      "status": "NEW",
+      "status": "ACTIVE",
       "priceHistory": [
         {
           "price": 134000,
@@ -28,7 +28,7 @@
       "location": "Bardonecchia",
       "price": 145000,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "sellerType": "Agenzia",
       "source": "Subito.it",
       "sourceUrl": "https://www.subito.it/appartamenti/bilocale-in-viale-della-vittoria-bardonecchia-torino-671198795.htm",
@@ -49,7 +49,7 @@
       "location": "Bardonecchia",
       "price": 154000,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "sellerType": "Agenzia",
       "source": "Subito.it",
       "sourceUrl": "https://www.subito.it/appartamenti/2-locali-a-bardonecchia-torino-670481446.htm",
@@ -70,7 +70,7 @@
       "location": "Bardonecchia",
       "price": 140000,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "sellerType": "Agenzia",
       "source": "Subito.it",
       "sourceUrl": "https://www.subito.it/uffici-locali-commerciali/negozio-bardonecchia-bd09vcg-torino-665432522.htm",
@@ -91,7 +91,7 @@
       "location": "Bardonecchia",
       "price": 115000,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "sellerType": "Agenzia",
       "source": "Subito.it",
       "sourceUrl": "https://www.subito.it/appartamenti/appartamento-bardonecchia-bd18vrg-torino-665044088.htm",
@@ -122,7 +122,7 @@
       "location": "Bardonecchia",
       "price": 199000,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "sellerType": "Agenzia",
       "source": "Subito.it",
       "sourceUrl": "https://www.subito.it/appartamenti/3-locali-a-bardonecchia-torino-664832481.htm",
@@ -143,7 +143,7 @@
       "location": "Bardonecchia",
       "price": 168000,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "sellerType": "Agenzia",
       "source": "Subito.it",
       "sourceUrl": "https://www.subito.it/loft-mansarde/attico-mansarda-bardonecchia-bd12vrg-torino-664815185.htm",
@@ -164,7 +164,7 @@
       "location": "Bardonecchia",
       "price": 210000,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "sellerType": "Agenzia",
       "source": "Subito.it",
       "sourceUrl": "https://www.subito.it/appartamenti/appartamento-bardonecchia-bd13vrg-torino-661481578.htm",
@@ -185,7 +185,7 @@
       "location": "Bardonecchia",
       "price": 195000,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "sellerType": "Agenzia",
       "source": "Subito.it",
       "sourceUrl": "https://www.subito.it/appartamenti/appartamento-bardonecchia-bd08vrg-torino-661078798.htm",
@@ -206,7 +206,7 @@
       "location": "Bardonecchia",
       "price": 220000,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "sellerType": "Agenzia",
       "source": "Subito.it",
       "sourceUrl": "https://www.subito.it/appartamenti/trilocale-bardonecchia-torino-659701541.htm",
@@ -227,7 +227,7 @@
       "location": "Bardonecchia",
       "price": 179000,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "sellerType": "Agenzia",
       "source": "Subito.it",
       "sourceUrl": "https://www.subito.it/appartamenti/2-locali-a-bardonecchia-torino-659434320.htm",
@@ -238,6 +238,27 @@
         {
           "price": 179000,
           "capturedAt": "2026-12-08T18:27:35.719Z"
+        }
+      ]
+    },
+    {
+      "id": "subito-657203379",
+      "externalId": "657203379",
+      "title": "Appartamento Bardonecchia [BD36VRG]",
+      "location": "Bardonecchia",
+      "price": 170000,
+      "firstSeenAt": "2026-12-15T11:26:59.396Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
+      "sellerType": "Agenzia",
+      "source": "Subito.it",
+      "sourceUrl": "https://www.subito.it/appartamenti/appartamento-bardonecchia-bd36vrg-torino-657203379.htm",
+      "sqm": 95,
+      "rooms": 5,
+      "status": "BACK_ONLINE",
+      "priceHistory": [
+        {
+          "price": 170000,
+          "capturedAt": "2026-12-15T11:26:59.396Z"
         }
       ]
     },
@@ -255,7 +276,7 @@
       "floor": "2° piano",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 200000,
@@ -278,7 +299,7 @@
       "floor": "1° piano",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 160000,
@@ -308,7 +329,7 @@
       "floor": "1° piano",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 140000,
@@ -341,7 +362,7 @@
       "floor": "1° piano",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 140000,
@@ -374,7 +395,7 @@
       "floor": "2° piano",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 215000,
@@ -408,7 +429,7 @@
       "floor": "piano terra",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 170000,
@@ -432,7 +453,7 @@
       "floor": "piano terra",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 250000,
@@ -462,7 +483,7 @@
       "floor": "3° piano",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 165000,
@@ -492,7 +513,7 @@
       "floor": "1° piano",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 240000,
@@ -515,7 +536,7 @@
       "floor": "2° piano",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 185000,
@@ -544,7 +565,7 @@
       "floor": "piano terra",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 258000,
@@ -575,7 +596,7 @@
       "floor": "piano terra",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 230000,
@@ -599,7 +620,7 @@
       "floor": "piano terra",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 109125,
@@ -668,7 +689,7 @@
       "floor": "1° piano",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 109125,
@@ -692,7 +713,7 @@
       "floor": "piano terra",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 109125,
@@ -761,7 +782,7 @@
       "floor": "piano terra",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 109125,
@@ -830,7 +851,7 @@
       "floor": "piano terra",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 109120,
@@ -899,7 +920,7 @@
       "floor": "piano terra",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 109125,
@@ -968,7 +989,7 @@
       "floor": "3° piano",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 240000,
@@ -998,7 +1019,7 @@
       "floor": "1° piano",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 185000,
@@ -1027,7 +1048,7 @@
       "floor": "4° piano",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 205000,
@@ -1057,7 +1078,7 @@
       "floor": "piano terra",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 150000,
@@ -1087,7 +1108,7 @@
       "floor": "2° piano",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 175000,
@@ -1116,7 +1137,7 @@
       "floor": "1° piano",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 189000,
@@ -1146,7 +1167,7 @@
       "floor": "piano terra",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 59000,
@@ -1177,7 +1198,7 @@
       "floor": "2° piano",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 250000,
@@ -1210,7 +1231,7 @@
       "floor": "1° piano",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 220000,
@@ -1242,7 +1263,7 @@
       "floor": "6° piano",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 115000,
@@ -1276,7 +1297,7 @@
       "floor": "piano terra",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 135000,
@@ -1309,7 +1330,7 @@
       "floor": "2° piano",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 250000,
@@ -1332,7 +1353,7 @@
       "floor": "3° piano",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 250000,
@@ -1365,7 +1386,7 @@
       "floor": "piano rialzato",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 210000,
@@ -1394,7 +1415,7 @@
       "floor": "1° piano",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 259000,
@@ -1428,7 +1449,7 @@
       "floor": "piano terra",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 237000,
@@ -1458,7 +1479,7 @@
       "floor": "1° piano",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 220000,
@@ -1491,7 +1512,7 @@
       "floor": "2° piano",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 210000,
@@ -1521,7 +1542,7 @@
       "floor": "piano terra",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 255000,
@@ -1545,7 +1566,7 @@
       "floor": "piano terra",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 27000,
@@ -1569,7 +1590,7 @@
       "floor": "piano seminterrato",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 98000,
@@ -1599,7 +1620,7 @@
       "floor": "piano rialzato",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 170000,
@@ -1629,7 +1650,7 @@
       "floor": "piano terra",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 145500,
@@ -1663,7 +1684,7 @@
       "floor": "piano rialzato",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 175000,
@@ -1687,7 +1708,7 @@
       "floor": "2° piano",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 165000,
@@ -1716,7 +1737,7 @@
       "floor": "piano terra",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 145490,
@@ -1750,7 +1771,7 @@
       "floor": "piano terra",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 109125,
@@ -1819,7 +1840,7 @@
       "floor": "piano terra",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 109125,
@@ -1887,7 +1908,7 @@
       "floor": "piano terra",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 109125,
@@ -1956,7 +1977,7 @@
       "floor": "piano terra",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 109125,
@@ -2025,7 +2046,7 @@
       "floor": "piano terra",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 109125,
@@ -2094,7 +2115,7 @@
       "floor": "1° piano",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 220000,
@@ -2126,7 +2147,7 @@
       "floor": "4° piano",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 225000,
@@ -2155,7 +2176,7 @@
       "floor": "1° piano",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 210000,
@@ -2188,7 +2209,7 @@
       "bathrooms": 1,
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 12000,
@@ -2219,7 +2240,7 @@
       "floor": "piano terra",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 197000,
@@ -2252,7 +2273,7 @@
       "floor": "1° piano",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 150000,
@@ -2281,7 +2302,7 @@
       "floor": "3° piano",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 230000,
@@ -2304,7 +2325,7 @@
       "floor": "piano rialzato",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 195000,
@@ -2327,7 +2348,7 @@
       "floor": "piano terra",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 190000,
@@ -2357,7 +2378,7 @@
       "floor": "2° piano",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 159000,
@@ -2387,7 +2408,7 @@
       "floor": "4° piano",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 220000,
@@ -2410,7 +2431,7 @@
       "floor": "2° piano",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 230000,
@@ -2443,7 +2464,7 @@
       "floor": "4° piano",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 69000,
@@ -2467,7 +2488,7 @@
       "floor": "1° piano",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 160000,
@@ -2496,7 +2517,7 @@
       "floor": "3° piano",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 154000,
@@ -2518,7 +2539,7 @@
       "bathrooms": 2,
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 190000,
@@ -2541,7 +2562,7 @@
       "floor": "2° piano",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 255000,
@@ -2570,7 +2591,7 @@
       "floor": "2° piano",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 230000,
@@ -2600,7 +2621,7 @@
       "floor": "piano rialzato",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 148000,
@@ -2630,7 +2651,7 @@
       "floor": "1° piano",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 160000,
@@ -2660,7 +2681,7 @@
       "floor": "3° piano",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 115000,
@@ -2690,7 +2711,7 @@
       "floor": "1° piano",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 162000,
@@ -2723,7 +2744,7 @@
       "floor": "piano terra",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 198000,
@@ -2747,7 +2768,7 @@
       "floor": "2° piano",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 135000,
@@ -2777,7 +2798,7 @@
       "floor": "piano terra",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 68000,
@@ -2810,7 +2831,7 @@
       "floor": "1° piano",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 109000,
@@ -2833,7 +2854,7 @@
       "floor": "1° piano",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 165000,
@@ -2865,7 +2886,7 @@
       "floor": "1° piano",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 185000,
@@ -2894,7 +2915,7 @@
       "floor": "2° piano",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 220000,
@@ -2917,7 +2938,7 @@
       "floor": "1° piano",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 120000,
@@ -2945,7 +2966,7 @@
       "floor": "3° piano",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 70000,
@@ -2976,7 +2997,7 @@
       "floor": "2° piano",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 40000,
@@ -3004,7 +3025,7 @@
       "floor": "3° piano",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 133000,
@@ -3033,7 +3054,7 @@
       "floor": "2° piano",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 247000,
@@ -3055,7 +3076,7 @@
       "floor": "piano ed",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 159000,
@@ -3079,7 +3100,7 @@
       "floor": "2° piano",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 250000,
@@ -3102,7 +3123,7 @@
       "floor": "1° piano",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 128000,
@@ -3125,7 +3146,7 @@
       "floor": "2° piano",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 165000,
@@ -3154,7 +3175,7 @@
       "bathrooms": 1,
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 12000,
@@ -3185,7 +3206,7 @@
       "floor": "1° piano",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 182000,
@@ -3208,7 +3229,7 @@
       "floor": "3° piano",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 220000,
@@ -3238,7 +3259,7 @@
       "floor": "1° piano",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 79000,
@@ -3261,7 +3282,7 @@
       "floor": "2° piano",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 98000,
@@ -3291,7 +3312,7 @@
       "floor": "piano rialzato",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 170000,
@@ -3320,7 +3341,7 @@
       "floor": "piano terra",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 215000,
@@ -3343,7 +3364,7 @@
       "floor": "2° piano",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 149000,
@@ -3373,7 +3394,7 @@
       "floor": "4° piano",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 198000,
@@ -3396,7 +3417,7 @@
       "floor": "2° piano",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 139000,
@@ -3419,7 +3440,7 @@
       "floor": "1° piano",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 180000,
@@ -3453,7 +3474,7 @@
       "floor": "piano rialzato",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 250000,
@@ -3476,7 +3497,7 @@
       "floor": "3° piano",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 120000,
@@ -3504,7 +3525,7 @@
       "floor": "piano terra",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 170000,
@@ -3538,7 +3559,7 @@
       "floor": "3° piano",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 190000,
@@ -3561,7 +3582,7 @@
       "floor": "3° piano",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 170000,
@@ -3584,7 +3605,7 @@
       "floor": "2° piano",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 195000,
@@ -3606,7 +3627,7 @@
       "bathrooms": 2,
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 130000,
@@ -3629,7 +3650,7 @@
       "floor": "2° piano",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 195000,
@@ -3651,7 +3672,7 @@
       "floor": "2° piano",
       "status": "ACTIVE",
       "firstSeenAt": "2026-08-23T07:33:36.219Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 225000,
@@ -3672,7 +3693,7 @@
       "status": "ACTIVE",
       "rooms": 2,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 110000,
@@ -3693,7 +3714,7 @@
       "rooms": 2,
       "sqm": 38,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 95000,
@@ -3719,7 +3740,7 @@
       "rooms": 2,
       "sqm": 50,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 175000,
@@ -3745,7 +3766,7 @@
       "rooms": 2,
       "sqm": 80,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 247000,
@@ -3766,7 +3787,7 @@
       "rooms": 2,
       "sqm": 60,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 185000,
@@ -3792,7 +3813,7 @@
       "rooms": 3,
       "sqm": 59,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 197000,
@@ -3813,7 +3834,7 @@
       "rooms": 2,
       "sqm": 50,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 165000,
@@ -3834,7 +3855,7 @@
       "rooms": 3,
       "sqm": 56,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 210000,
@@ -3866,7 +3887,7 @@
       "rooms": 2,
       "sqm": 51,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 185000,
@@ -3892,7 +3913,7 @@
       "rooms": 2,
       "sqm": 48,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 169000,
@@ -3919,7 +3940,7 @@
       "rooms": 1,
       "sqm": 40,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 59000,
@@ -3947,7 +3968,7 @@
       "rooms": 3,
       "sqm": 80,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 250000,
@@ -3977,7 +3998,7 @@
       "rooms": 2,
       "sqm": 51,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 98000,
@@ -4004,7 +4025,7 @@
       "rooms": 3,
       "sqm": 70,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 199000,
@@ -4025,7 +4046,7 @@
       "rooms": 4,
       "sqm": 100,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 250000,
@@ -4050,7 +4071,7 @@
       "status": "ACTIVE",
       "sqm": 90,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 109125,
@@ -4116,7 +4137,7 @@
       "rooms": 2,
       "sqm": 56,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 170000,
@@ -4142,7 +4163,7 @@
       "rooms": 2,
       "sqm": 56,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 198000,
@@ -4163,7 +4184,7 @@
       "rooms": 4,
       "sqm": 100,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 240000,
@@ -4189,7 +4210,7 @@
       "status": "ACTIVE",
       "sqm": 90,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 145500,
@@ -4220,7 +4241,7 @@
       "rooms": 2,
       "sqm": 45,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 159000,
@@ -4241,7 +4262,7 @@
       "rooms": 3,
       "sqm": 53,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 229000,
@@ -4267,7 +4288,7 @@
       "rooms": 1,
       "sqm": 30,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 80000,
@@ -4288,7 +4309,7 @@
       "rooms": 2,
       "sqm": 44,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 133000,
@@ -4314,7 +4335,7 @@
       "rooms": 2,
       "sqm": 59,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 170000,
@@ -4341,7 +4362,7 @@
       "rooms": 4,
       "sqm": 87,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 185000,
@@ -4362,7 +4383,7 @@
       "rooms": 2,
       "sqm": 60,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 200000,
@@ -4383,7 +4404,7 @@
       "rooms": 2,
       "sqm": 60,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 180000,
@@ -4404,7 +4425,7 @@
       "rooms": 2,
       "sqm": 40,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 130000,
@@ -4424,7 +4445,7 @@
       "status": "ACTIVE",
       "sqm": 145,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 240000,
@@ -4445,7 +4466,7 @@
       "rooms": 3,
       "sqm": 60,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 178000,
@@ -4477,7 +4498,7 @@
       "rooms": 2,
       "sqm": 59,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 215000,
@@ -4504,7 +4525,7 @@
       "status": "ACTIVE",
       "sqm": 102,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 198000,
@@ -4530,7 +4551,7 @@
       "rooms": 2,
       "sqm": 54,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 159000,
@@ -4557,7 +4578,7 @@
       "rooms": 3,
       "sqm": 63,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 210000,
@@ -4582,7 +4603,7 @@
       "status": "ACTIVE",
       "sqm": 100,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 240000,
@@ -4603,7 +4624,7 @@
       "rooms": 2,
       "sqm": 55,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 118000,
@@ -4630,7 +4651,7 @@
       "rooms": 2,
       "sqm": 50,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 237000,
@@ -4657,7 +4678,7 @@
       "rooms": 3,
       "sqm": 72,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 149000,
@@ -4684,7 +4705,7 @@
       "rooms": 3,
       "sqm": 80,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 198000,
@@ -4705,7 +4726,7 @@
       "rooms": 4,
       "sqm": 80,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 182000,
@@ -4725,7 +4746,7 @@
       "status": "ACTIVE",
       "sqm": 90,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 145490,
@@ -4755,7 +4776,7 @@
       "status": "ACTIVE",
       "sqm": 90,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 109120,
@@ -4820,7 +4841,7 @@
       "status": "ACTIVE",
       "sqm": 45,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 170000,
@@ -4841,7 +4862,7 @@
       "rooms": 3,
       "sqm": 77,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 259000,
@@ -4873,7 +4894,7 @@
       "rooms": 3,
       "sqm": 70,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 225000,
@@ -4898,7 +4919,7 @@
       "status": "ACTIVE",
       "sqm": 90,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 109125,
@@ -4964,7 +4985,7 @@
       "rooms": 2,
       "sqm": 50,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 180000,
@@ -4996,7 +5017,7 @@
       "rooms": 2,
       "sqm": 60,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 195000,
@@ -5016,7 +5037,7 @@
       "status": "ACTIVE",
       "sqm": 90,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 109125,
@@ -5082,7 +5103,7 @@
       "rooms": 2,
       "sqm": 50,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 168000,
@@ -5103,7 +5124,7 @@
       "rooms": 3,
       "sqm": 75,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 195000,
@@ -5129,7 +5150,7 @@
       "rooms": 2,
       "sqm": 45,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 190000,
@@ -5156,7 +5177,7 @@
       "rooms": 3,
       "sqm": 96,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 165000,
@@ -5177,7 +5198,7 @@
       "rooms": 3,
       "sqm": 78,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 250000,
@@ -5205,7 +5226,7 @@
       "rooms": 2,
       "sqm": 52,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 190000,
@@ -5231,7 +5252,7 @@
       "rooms": 3,
       "sqm": 70,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 165000,
@@ -5260,7 +5281,7 @@
       "rooms": 2,
       "sqm": 70,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 230000,
@@ -5281,7 +5302,7 @@
       "rooms": 2,
       "sqm": 51,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 160000,
@@ -5308,7 +5329,7 @@
       "rooms": 2,
       "sqm": 51,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 175000,
@@ -5334,7 +5355,7 @@
       "rooms": 1,
       "sqm": 33,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 98000,
@@ -5361,7 +5382,7 @@
       "rooms": 2,
       "sqm": 52,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 139000,
@@ -5389,7 +5410,7 @@
       "rooms": 2,
       "sqm": 61,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 150000,
@@ -5410,7 +5431,7 @@
       "rooms": 2,
       "sqm": 52,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 210000,
@@ -5431,7 +5452,7 @@
       "rooms": 2,
       "sqm": 45,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 120000,
@@ -5458,7 +5479,7 @@
       "rooms": 2,
       "sqm": 48,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 258000,
@@ -5486,7 +5507,7 @@
       "rooms": 1,
       "sqm": 25,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 79000,
@@ -5512,7 +5533,7 @@
       "rooms": 3,
       "sqm": 70,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 240000,
@@ -5533,7 +5554,7 @@
       "rooms": 2,
       "sqm": 61,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 210000,
@@ -5560,7 +5581,7 @@
       "rooms": 3,
       "sqm": 85,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 220000,
@@ -5581,7 +5602,7 @@
       "rooms": 2,
       "sqm": 38,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 150000,
@@ -5602,7 +5623,7 @@
       "rooms": 2,
       "sqm": 54,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 250000,
@@ -5629,7 +5650,7 @@
       "rooms": 3,
       "sqm": 90,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 170000,
@@ -5650,7 +5671,7 @@
       "rooms": 2,
       "sqm": 42,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 115000,
@@ -5677,7 +5698,7 @@
       "rooms": 3,
       "sqm": 91,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 180000,
@@ -5698,7 +5719,7 @@
       "rooms": 2,
       "sqm": 55,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 185000,
@@ -5719,7 +5740,7 @@
       "rooms": 3,
       "sqm": 82,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 250000,
@@ -5745,7 +5766,7 @@
       "rooms": 2,
       "sqm": 45,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 135000,
@@ -5772,7 +5793,7 @@
       "rooms": 2,
       "sqm": 45,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 148000,
@@ -5799,7 +5820,7 @@
       "rooms": 3,
       "sqm": 85,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 255000,
@@ -5820,7 +5841,7 @@
       "rooms": 2,
       "sqm": 47,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 150000,
@@ -5841,7 +5862,7 @@
       "rooms": 3,
       "sqm": 90,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 220000,
@@ -5861,7 +5882,7 @@
       "status": "ACTIVE",
       "sqm": 90,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 109125,
@@ -5926,7 +5947,7 @@
       "status": "ACTIVE",
       "rooms": 2,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 137000,
@@ -5947,7 +5968,7 @@
       "rooms": 2,
       "sqm": 47,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 158000,
@@ -5967,7 +5988,7 @@
       "status": "ACTIVE",
       "rooms": 2,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 149000,
@@ -5988,7 +6009,7 @@
       "rooms": 3,
       "sqm": 61,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 220000,
@@ -6017,7 +6038,7 @@
       "rooms": 2,
       "sqm": 47,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 125000,
@@ -6038,7 +6059,7 @@
       "rooms": 3,
       "sqm": 78,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 238000,
@@ -6063,7 +6084,7 @@
       "status": "ACTIVE",
       "sqm": 655,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 170000,
@@ -6084,7 +6105,7 @@
       "rooms": 3,
       "sqm": 78,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 238000,
@@ -6110,7 +6131,7 @@
       "rooms": 3,
       "sqm": 60,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 95000,
@@ -6131,7 +6152,7 @@
       "rooms": 2,
       "sqm": 50,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 225000,
@@ -6157,7 +6178,7 @@
       "status": "ACTIVE",
       "sqm": 190,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 130000,
@@ -6177,7 +6198,7 @@
       "status": "ACTIVE",
       "sqm": 90,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 109125,
@@ -6198,7 +6219,7 @@
       "rooms": 1,
       "sqm": 18,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 62000,
@@ -6219,7 +6240,7 @@
       "rooms": 1,
       "sqm": 35,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 115000,
@@ -6249,7 +6270,7 @@
       "status": "ACTIVE",
       "sqm": 161,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 235000,
@@ -6270,7 +6291,7 @@
       "rooms": 3,
       "sqm": 55,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 150000,
@@ -6291,7 +6312,7 @@
       "rooms": 3,
       "sqm": 63,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 230000,
@@ -6317,7 +6338,7 @@
       "status": "ACTIVE",
       "sqm": 650,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 190000,
@@ -6337,7 +6358,7 @@
       "status": "ACTIVE",
       "sqm": 95,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 88000,
@@ -6358,7 +6379,7 @@
       "rooms": 3,
       "sqm": 72,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 230000,
@@ -6379,7 +6400,7 @@
       "rooms": 1,
       "sqm": 28,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 70000,
@@ -6407,7 +6428,7 @@
       "rooms": 3,
       "sqm": 75,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 135000,
@@ -6427,7 +6448,7 @@
       "status": "ACTIVE",
       "sqm": 90,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 145500,
@@ -6458,7 +6479,7 @@
       "rooms": 3,
       "sqm": 88,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 230000,
@@ -6488,7 +6509,7 @@
       "rooms": 2,
       "sqm": 38,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 95000,
@@ -6514,7 +6535,7 @@
       "rooms": 2,
       "sqm": 60,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 185000,
@@ -6540,7 +6561,7 @@
       "rooms": 2,
       "sqm": 62,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 140000,
@@ -6570,7 +6591,7 @@
       "rooms": 2,
       "sqm": 62,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 140000,
@@ -6599,7 +6620,7 @@
       "status": "ACTIVE",
       "sqm": 95,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 170000,
@@ -6620,7 +6641,7 @@
       "rooms": 2,
       "sqm": 52,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 220000,
@@ -6641,7 +6662,7 @@
       "rooms": 3,
       "sqm": 70,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 189000,
@@ -6668,7 +6689,7 @@
       "rooms": 2,
       "sqm": 58,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 255000,
@@ -6689,7 +6710,7 @@
       "rooms": 2,
       "sqm": 50,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 225000,
@@ -6716,7 +6737,7 @@
       "rooms": 2,
       "sqm": 60,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 215000,
@@ -6743,7 +6764,7 @@
       "status": "ACTIVE",
       "sqm": 90,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 109125,
@@ -6808,7 +6829,7 @@
       "status": "ACTIVE",
       "rooms": 2,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 150000,
@@ -6829,7 +6850,7 @@
       "rooms": 2,
       "sqm": 54,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 138000,
@@ -6850,7 +6871,7 @@
       "rooms": 3,
       "sqm": 57,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 220000,
@@ -6871,7 +6892,7 @@
       "rooms": 2,
       "sqm": 72,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 200000,
@@ -6892,7 +6913,7 @@
       "rooms": 2,
       "sqm": 70,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 210000,
@@ -6913,7 +6934,7 @@
       "rooms": 4,
       "sqm": 120,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 250000,
@@ -6943,7 +6964,7 @@
       "rooms": 3,
       "sqm": 57,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 172000,
@@ -6964,7 +6985,7 @@
       "rooms": 2,
       "sqm": 45,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 225000,
@@ -6991,7 +7012,7 @@
       "rooms": 2,
       "sqm": 50,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 95000,
@@ -7012,7 +7033,7 @@
       "rooms": 1,
       "sqm": 40,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 99000,
@@ -7033,7 +7054,7 @@
       "rooms": 2,
       "sqm": 50,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 220000,
@@ -7060,7 +7081,7 @@
       "rooms": 1,
       "sqm": 25,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 90000,
@@ -7086,7 +7107,7 @@
       "rooms": 1,
       "sqm": 40,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 165000,
@@ -7112,7 +7133,7 @@
       "status": "ACTIVE",
       "sqm": 95,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 100000,
@@ -7133,7 +7154,7 @@
       "rooms": 2,
       "sqm": 45,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 120000,
@@ -7160,7 +7181,7 @@
       "rooms": 1,
       "sqm": 35,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 150000,
@@ -7186,7 +7207,7 @@
       "status": "ACTIVE",
       "sqm": 90,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 145500,
@@ -7206,7 +7227,7 @@
       "status": "ACTIVE",
       "sqm": 90,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 109125,
@@ -7272,7 +7293,7 @@
       "rooms": 2,
       "sqm": 70,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 170000,
@@ -7292,7 +7313,7 @@
       "status": "ACTIVE",
       "sqm": 95,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 159000,
@@ -7313,7 +7334,7 @@
       "rooms": 1,
       "sqm": 33,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 68000,
@@ -7338,7 +7359,7 @@
       "status": "ACTIVE",
       "rooms": 2,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 225000,
@@ -7372,7 +7393,7 @@
       "rooms": 1,
       "sqm": 33,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 68000,
@@ -7398,7 +7419,7 @@
       "rooms": 3,
       "sqm": 75,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 205000,
@@ -7424,7 +7445,7 @@
       "status": "ACTIVE",
       "rooms": 2,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 165000,
@@ -7445,7 +7466,7 @@
       "rooms": 4,
       "sqm": 70,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 165000,
@@ -7474,7 +7495,7 @@
       "rooms": 2,
       "sqm": 60,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 160000,
@@ -7500,7 +7521,7 @@
       "status": "ACTIVE",
       "rooms": 1,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 135000,
@@ -7534,7 +7555,7 @@
       "rooms": 1,
       "sqm": 25,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 98000,
@@ -7555,7 +7576,7 @@
       "rooms": 1,
       "sqm": 22,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 69000,
@@ -7575,7 +7596,7 @@
       "status": "ACTIVE",
       "sqm": 92,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 180000,
@@ -7595,7 +7616,7 @@
       "status": "ACTIVE",
       "sqm": 90,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 109125,
@@ -7659,7 +7680,7 @@
       "sourceUrl": "https://www.immobiliare.it/annunci/125204443/",
       "status": "ACTIVE",
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 35000,
@@ -7679,7 +7700,7 @@
       "status": "ACTIVE",
       "sqm": 65,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 220000,
@@ -7698,7 +7719,7 @@
       "sourceUrl": "https://www.immobiliare.it/annunci/129959282/",
       "status": "ACTIVE",
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 185000,
@@ -7719,7 +7740,7 @@
       "rooms": 2,
       "sqm": 50,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 149000,
@@ -7739,7 +7760,7 @@
       "status": "ACTIVE",
       "sqm": 37,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 132000,
@@ -7759,7 +7780,7 @@
       "status": "ACTIVE",
       "sqm": 90,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 109125,
@@ -7780,7 +7801,7 @@
       "rooms": 3,
       "sqm": 75,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 225000,
@@ -7800,7 +7821,7 @@
       "status": "ACTIVE",
       "rooms": 1,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 93000,
@@ -7820,7 +7841,7 @@
       "status": "ACTIVE",
       "rooms": 3,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 250000,
@@ -7840,7 +7861,7 @@
       "status": "ACTIVE",
       "sqm": 250,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 110000,
@@ -7866,7 +7887,7 @@
       "status": "ACTIVE",
       "rooms": 2,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 215000,
@@ -7887,7 +7908,7 @@
       "rooms": 3,
       "sqm": 60,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 195000,
@@ -7908,7 +7929,7 @@
       "rooms": 2,
       "sqm": 55,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "priceHistory": [
         {
           "price": 195000,
@@ -7928,7 +7949,7 @@
       "rooms": 2,
       "receivedAt": "2026-11-01T08:50:19.000Z",
       "firstSeenAt": "2026-08-31T10:58:54.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -7954,7 +7975,7 @@
       "rooms": 3,
       "receivedAt": "2026-08-31T10:58:54.000Z",
       "firstSeenAt": "2026-08-31T10:58:54.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -7981,7 +8002,7 @@
       "rooms": 3,
       "receivedAt": "2026-08-31T10:58:54.000Z",
       "firstSeenAt": "2026-08-31T10:58:54.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -8008,7 +8029,7 @@
       "rooms": 1,
       "receivedAt": "2026-09-01T08:20:29.000Z",
       "firstSeenAt": "2026-09-01T08:20:29.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -8035,7 +8056,7 @@
       "rooms": 2,
       "receivedAt": "2026-09-01T09:26:22.000Z",
       "firstSeenAt": "2026-09-01T09:26:22.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -8056,7 +8077,7 @@
       "rooms": 4,
       "receivedAt": "2026-09-01T09:26:22.000Z",
       "firstSeenAt": "2026-09-01T09:26:22.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -8077,7 +8098,7 @@
       "rooms": 3,
       "receivedAt": "2026-09-01T10:20:53.000Z",
       "firstSeenAt": "2026-09-01T10:20:53.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -8104,7 +8125,7 @@
       "rooms": 1,
       "receivedAt": "2026-09-07T09:09:06.000Z",
       "firstSeenAt": "2026-09-01T10:21:20.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -8131,7 +8152,7 @@
       "rooms": 1,
       "receivedAt": "2026-09-02T11:29:48.000Z",
       "firstSeenAt": "2026-09-01T11:37:28.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -8158,7 +8179,7 @@
       "rooms": 1,
       "receivedAt": "2026-09-02T07:02:02.000Z",
       "firstSeenAt": "2026-09-02T07:02:02.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -8184,7 +8205,7 @@
       "rooms": 2,
       "receivedAt": "2026-09-06T08:46:43.000Z",
       "firstSeenAt": "2026-09-02T08:05:46.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -8219,7 +8240,7 @@
       "rooms": 2,
       "receivedAt": "2026-09-02T08:20:53.000Z",
       "firstSeenAt": "2026-09-02T08:20:53.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -8246,7 +8267,7 @@
       "rooms": 1,
       "receivedAt": "2026-09-02T08:47:32.000Z",
       "firstSeenAt": "2026-09-02T08:47:32.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -8267,7 +8288,7 @@
       "rooms": 4,
       "receivedAt": "2026-09-05T10:22:57.000Z",
       "firstSeenAt": "2026-09-03T05:11:22.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -8288,7 +8309,7 @@
       "rooms": 3,
       "receivedAt": "2026-09-03T09:39:59.000Z",
       "firstSeenAt": "2026-09-03T09:39:59.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -8317,7 +8338,7 @@
       "rooms": 2,
       "receivedAt": "2026-12-07T09:34:01.000Z",
       "firstSeenAt": "2026-09-03T09:39:59.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -8344,7 +8365,7 @@
       "rooms": 2,
       "receivedAt": "2026-12-06T09:24:22.000Z",
       "firstSeenAt": "2026-09-03T09:39:59.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -8371,7 +8392,7 @@
       "rooms": 3,
       "receivedAt": "2026-12-10T14:33:29.000Z",
       "firstSeenAt": "2026-09-03T12:23:45.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -8394,7 +8415,7 @@
       "externalId": "36723570",
       "firstSeenAt": "2026-09-03T16:13:50.000Z",
       "id": "idealista-36723570",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "location": "Bardonecchia",
       "price": 179000,
       "priceHistory": [
@@ -8421,7 +8442,7 @@
       "externalId": "132169800",
       "firstSeenAt": "2026-09-03T16:33:46.000Z",
       "id": "immobiliare-132169800",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "location": "Bardonecchia",
       "price": 179000,
       "priceHistory": [
@@ -8448,7 +8469,7 @@
       "externalId": "54664042",
       "firstSeenAt": "2026-09-03T20:00:53.000Z",
       "id": "casa-54664042",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "location": "Bardonecchia",
       "price": 179000,
       "priceHistory": [
@@ -8475,7 +8496,7 @@
       "externalId": "33867029",
       "firstSeenAt": "2026-09-04T19:37:15.000Z",
       "id": "idealista-33867029",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "location": "Bardonecchia",
       "price": 160000,
       "priceHistory": [
@@ -8502,7 +8523,7 @@
       "externalId": "34617693",
       "firstSeenAt": "2026-09-04T19:37:15.000Z",
       "id": "idealista-34617693",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "location": "Bardonecchia",
       "price": 165000,
       "priceHistory": [
@@ -8531,7 +8552,7 @@
       "externalId": "34817398",
       "firstSeenAt": "2026-09-04T19:37:15.000Z",
       "id": "idealista-34817398",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "location": "Bardonecchia",
       "price": 198000,
       "priceHistory": [
@@ -8552,7 +8573,7 @@
       "externalId": "36102087",
       "firstSeenAt": "2026-09-05T10:22:57.000Z",
       "id": "idealista-36102087",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "location": "Bardonecchia",
       "price": 250000,
       "priceHistory": [
@@ -8580,7 +8601,7 @@
       "externalId": "33315633",
       "firstSeenAt": "2026-09-06T08:46:43.000Z",
       "id": "idealista-33315633",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "location": "Bardonecchia",
       "price": 98000,
       "priceHistory": [
@@ -8607,7 +8628,7 @@
       "externalId": "132212310",
       "firstSeenAt": "2026-09-06T11:03:22.000Z",
       "id": "immobiliare-132212310",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "location": "Bardonecchia",
       "price": 69500,
       "priceHistory": [
@@ -8628,7 +8649,7 @@
       "externalId": "35611779",
       "firstSeenAt": "2026-09-07T09:09:06.000Z",
       "id": "idealista-35611779",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "location": "Bardonecchia",
       "price": 109125,
       "priceHistory": [
@@ -8694,7 +8715,7 @@
       "externalId": "36110235",
       "firstSeenAt": "2026-09-07T09:09:06.000Z",
       "id": "idealista-36110235",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "location": "Bardonecchia",
       "price": 138000,
       "priceHistory": [
@@ -8720,7 +8741,7 @@
       "externalId": "35388407",
       "firstSeenAt": "2026-09-07T16:27:01.000Z",
       "id": "idealista-35388407",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "location": "Bardonecchia",
       "price": 179000,
       "priceHistory": [
@@ -8751,7 +8772,7 @@
       "externalId": "36240645",
       "firstSeenAt": "2026-09-08T09:22:50.000Z",
       "id": "idealista-36240645",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "location": "Bardonecchia",
       "price": 175000,
       "priceHistory": [
@@ -8777,7 +8798,7 @@
       "externalId": "36461842",
       "firstSeenAt": "2026-09-08T09:22:50.000Z",
       "id": "idealista-36461842",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "location": "Bardonecchia",
       "price": 170000,
       "priceHistory": [
@@ -8806,7 +8827,7 @@
       "rooms": 5,
       "receivedAt": "2026-12-08T09:24:56.000Z",
       "firstSeenAt": "2026-12-08T09:24:56.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -8824,7 +8845,7 @@
       "externalId": "36763938",
       "firstSeenAt": "2026-09-09T14:17:11.000Z",
       "id": "idealista-36763938",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "location": "Bardonecchia",
       "price": 250000,
       "priceHistory": [
@@ -8852,7 +8873,7 @@
       "externalId": "54700261",
       "firstSeenAt": "2026-09-10T11:11:24.000Z",
       "id": "casa-54700261",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "location": "Bardonecchia",
       "price": 250000,
       "priceHistory": [
@@ -8880,7 +8901,7 @@
       "externalId": "36773220",
       "firstSeenAt": "2026-09-10T06:06:00.000Z",
       "id": "idealista-36773220",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "location": "Bardonecchia",
       "price": 109125,
       "priceHistory": [
@@ -8901,7 +8922,7 @@
       "externalId": "35101215",
       "firstSeenAt": "2026-09-10T09:32:08.000Z",
       "id": "idealista-35101215",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "location": "Bardonecchia",
       "price": 230000,
       "priceHistory": [
@@ -8931,7 +8952,7 @@
       "externalId": "35914794",
       "firstSeenAt": "2026-09-10T09:32:08.000Z",
       "id": "idealista-35914794",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "location": "Bardonecchia",
       "price": 237000,
       "priceHistory": [
@@ -8966,7 +8987,7 @@
       "rooms": 3,
       "receivedAt": "2026-09-11T14:30:11.000Z",
       "firstSeenAt": "2026-09-11T14:30:11.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -9032,7 +9053,7 @@
       "rooms": 4,
       "receivedAt": "2026-09-11T14:30:11.000Z",
       "firstSeenAt": "2026-09-11T14:30:11.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -9098,7 +9119,7 @@
       "rooms": 4,
       "receivedAt": "2026-09-11T14:30:11.000Z",
       "firstSeenAt": "2026-09-11T14:30:11.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -9164,7 +9185,7 @@
       "rooms": 4,
       "receivedAt": "2026-09-22T11:18:58.000Z",
       "firstSeenAt": "2026-09-14T11:19:29.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -9185,7 +9206,7 @@
       "rooms": 2,
       "receivedAt": "2026-09-14T13:29:19.000Z",
       "firstSeenAt": "2026-09-14T13:29:19.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -9212,7 +9233,7 @@
       "rooms": 4,
       "receivedAt": "2026-09-14T13:29:19.000Z",
       "firstSeenAt": "2026-09-14T13:29:19.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -9242,7 +9263,7 @@
       "rooms": 5,
       "receivedAt": "2026-12-09T09:30:33.000Z",
       "firstSeenAt": "2026-09-14T13:29:19.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -9263,7 +9284,7 @@
       "rooms": 3,
       "receivedAt": "2026-09-16T10:16:57.000Z",
       "firstSeenAt": "2026-09-14T14:20:00.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -9321,7 +9342,7 @@
       "externalId": "54730016",
       "firstSeenAt": "2026-09-15T11:35:38.000Z",
       "id": "casa-54730016",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "location": "Bardonecchia",
       "price": 109125,
       "priceHistory": [
@@ -9387,7 +9408,7 @@
       "externalId": "36812304",
       "firstSeenAt": "2026-09-15T09:38:40.000Z",
       "id": "idealista-36812304",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "location": "Bardonecchia",
       "price": 109126,
       "priceHistory": [
@@ -9453,7 +9474,7 @@
       "externalId": "35594885",
       "firstSeenAt": "2026-09-15T09:38:40.000Z",
       "id": "idealista-35594885",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "location": "Bardonecchia",
       "price": 109125,
       "priceHistory": [
@@ -9519,7 +9540,7 @@
       "externalId": "36343449",
       "firstSeenAt": "2026-09-15T09:38:40.000Z",
       "id": "idealista-36343449",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "location": "Bardonecchia",
       "price": 109125,
       "priceHistory": [
@@ -9585,7 +9606,7 @@
       "externalId": "36342437",
       "firstSeenAt": "2026-09-15T09:38:40.000Z",
       "id": "idealista-36342437",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "location": "Bardonecchia",
       "price": 109120,
       "priceHistory": [
@@ -9651,7 +9672,7 @@
       "externalId": "132432712",
       "firstSeenAt": "2026-09-15T10:11:30.000Z",
       "id": "immobiliare-132432712",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "location": "Bardonecchia",
       "price": 165000,
       "priceHistory": [
@@ -9672,7 +9693,7 @@
       "externalId": "35780911",
       "firstSeenAt": "2026-09-15T14:19:47.000Z",
       "id": "idealista-35780911",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "location": "Bardonecchia",
       "price": 109125,
       "priceHistory": [
@@ -9738,7 +9759,7 @@
       "externalId": "36343114",
       "firstSeenAt": "2026-09-16T10:16:57.000Z",
       "id": "idealista-36343114",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "location": "Bardonecchia",
       "price": 109125,
       "priceHistory": [
@@ -9804,7 +9825,7 @@
       "externalId": "36835410",
       "firstSeenAt": "2026-09-16T10:33:15.000Z",
       "id": "idealista-36835410",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "location": "Bardonecchia",
       "price": 109125,
       "priceHistory": [
@@ -9830,7 +9851,7 @@
       "externalId": "54041750",
       "firstSeenAt": "2026-09-16T11:18:49.000Z",
       "id": "casa-54041750",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "location": "Bardonecchia",
       "price": 109125,
       "priceHistory": [
@@ -9896,7 +9917,7 @@
       "externalId": "54745886",
       "firstSeenAt": "2026-09-16T13:04:47.000Z",
       "id": "casa-54745886",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "location": "Bardonecchia",
       "price": 109125,
       "priceHistory": [
@@ -9930,7 +9951,7 @@
       "rooms": 3,
       "receivedAt": "2026-12-08T09:24:56.000Z",
       "firstSeenAt": "2026-12-08T09:24:56.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -9949,7 +9970,7 @@
       "externalId": "132467940",
       "firstSeenAt": "2026-09-16T13:19:05.000Z",
       "id": "immobiliare-132467940",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "location": "Bardonecchia",
       "price": 195000,
       "priceHistory": [
@@ -9976,7 +9997,7 @@
       "externalId": "132486686",
       "firstSeenAt": "2026-09-16T15:44:57.000Z",
       "id": "immobiliare-132486686",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "location": "Bardonecchia",
       "price": 210000,
       "priceHistory": [
@@ -10005,7 +10026,7 @@
       "externalId": "54747061",
       "firstSeenAt": "2026-09-16T15:49:22.000Z",
       "id": "casa-54747061",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "location": "Bardonecchia",
       "price": 195000,
       "priceHistory": [
@@ -10032,7 +10053,7 @@
       "externalId": "36839775",
       "firstSeenAt": "2026-09-17T10:01:57.000Z",
       "id": "idealista-36839775",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "location": "Bardonecchia",
       "price": 210000,
       "priceHistory": [
@@ -10061,7 +10082,7 @@
       "externalId": "54749971",
       "firstSeenAt": "2026-09-17T11:03:37.000Z",
       "id": "casa-54749971",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "location": "Bardonecchia",
       "price": 210000,
       "priceHistory": [
@@ -10090,7 +10111,7 @@
       "externalId": "132502800",
       "firstSeenAt": "2026-09-17T08:26:11.000Z",
       "id": "immobiliare-132502800",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "location": "Bardonecchia",
       "price": 195000,
       "priceHistory": [
@@ -10117,7 +10138,7 @@
       "externalId": "35765203",
       "firstSeenAt": "2026-09-17T10:01:57.000Z",
       "id": "idealista-35765203",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "location": "Bardonecchia",
       "price": 145500,
       "priceHistory": [
@@ -10148,7 +10169,7 @@
       "externalId": "35643253",
       "firstSeenAt": "2026-09-17T10:01:57.000Z",
       "id": "idealista-35643253",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "location": "Bardonecchia",
       "price": 145490,
       "priceHistory": [
@@ -10179,7 +10200,7 @@
       "externalId": "36846575",
       "firstSeenAt": "2026-09-17T10:18:40.000Z",
       "id": "idealista-36846575",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "location": "Bardonecchia",
       "price": 195000,
       "priceHistory": [
@@ -10206,7 +10227,7 @@
       "externalId": "54754508",
       "firstSeenAt": "2026-09-17T13:17:11.000Z",
       "id": "casa-54754508",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "location": "Bardonecchia",
       "price": 195000,
       "priceHistory": [
@@ -10241,7 +10262,7 @@
       "rooms": 3,
       "receivedAt": "2026-09-18T19:37:34.000Z",
       "firstSeenAt": "2026-09-18T19:37:34.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -10262,7 +10283,7 @@
       "rooms": 1,
       "receivedAt": "2026-12-02T09:58:49.000Z",
       "firstSeenAt": "2026-09-19T09:26:17.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -10289,7 +10310,7 @@
       "rooms": 3,
       "receivedAt": "2026-09-19T09:26:17.000Z",
       "firstSeenAt": "2026-09-19T09:26:17.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -10355,7 +10376,7 @@
       "rooms": 4,
       "receivedAt": "2026-09-21T09:08:24.000Z",
       "firstSeenAt": "2026-09-20T00:04:15.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -10376,7 +10397,7 @@
       "rooms": 3,
       "receivedAt": "2026-12-08T09:24:56.000Z",
       "firstSeenAt": "2026-12-08T09:24:56.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -10403,7 +10424,7 @@
       "rooms": 3,
       "receivedAt": "2026-09-20T10:07:58.000Z",
       "firstSeenAt": "2026-09-20T10:07:58.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -10432,7 +10453,7 @@
       "rooms": 2,
       "receivedAt": "2026-09-21T07:35:27.000Z",
       "firstSeenAt": "2026-09-21T07:35:27.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -10453,7 +10474,7 @@
       "rooms": 1,
       "receivedAt": "2026-09-21T09:08:24.000Z",
       "firstSeenAt": "2026-09-21T09:08:24.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -10519,7 +10540,7 @@
       "rooms": 1,
       "receivedAt": "2026-09-21T09:08:24.000Z",
       "firstSeenAt": "2026-09-21T09:08:24.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -10550,7 +10571,7 @@
       "rooms": 2,
       "receivedAt": "2026-12-06T09:24:22.000Z",
       "firstSeenAt": "2026-09-21T09:08:24.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -10577,7 +10598,7 @@
       "rooms": 3,
       "receivedAt": "2026-12-03T09:40:08.000Z",
       "firstSeenAt": "2026-09-21T09:48:40.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -10606,7 +10627,7 @@
       "rooms": 4,
       "receivedAt": "2026-09-24T10:49:55.000Z",
       "firstSeenAt": "2026-09-21T23:38:39.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -10627,7 +10648,7 @@
       "rooms": 3,
       "receivedAt": "2026-12-04T09:39:13.000Z",
       "firstSeenAt": "2026-09-22T09:41:54.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -10656,7 +10677,7 @@
       "rooms": 3,
       "receivedAt": "2026-09-22T09:41:54.000Z",
       "firstSeenAt": "2026-09-22T09:41:54.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -10683,7 +10704,7 @@
       "rooms": 4,
       "receivedAt": "2026-12-07T09:34:01.000Z",
       "firstSeenAt": "2026-09-22T09:41:54.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -10710,7 +10731,7 @@
       "rooms": 3,
       "receivedAt": "2026-09-22T11:03:43.000Z",
       "firstSeenAt": "2026-09-22T11:03:43.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -10736,7 +10757,7 @@
       "rooms": 3,
       "receivedAt": "2026-09-22T14:17:20.000Z",
       "firstSeenAt": "2026-09-22T14:17:20.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -10757,7 +10778,7 @@
       "rooms": 3,
       "receivedAt": "2026-09-22T16:10:57.000Z",
       "firstSeenAt": "2026-09-22T16:10:57.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -10785,7 +10806,7 @@
       "rooms": 3,
       "receivedAt": "2026-09-24T10:49:55.000Z",
       "firstSeenAt": "2026-09-23T10:02:19.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -10813,7 +10834,7 @@
       "rooms": 2,
       "receivedAt": "2026-09-23T10:02:19.000Z",
       "firstSeenAt": "2026-09-23T10:02:19.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -10843,7 +10864,7 @@
       "rooms": 2,
       "receivedAt": "2026-09-23T10:02:19.000Z",
       "firstSeenAt": "2026-09-23T10:02:19.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -10873,7 +10894,7 @@
       "rooms": 3,
       "receivedAt": "2026-09-23T11:33:35.000Z",
       "firstSeenAt": "2026-09-23T11:33:35.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -10901,7 +10922,7 @@
       "rooms": 4,
       "receivedAt": "2026-09-23T11:33:35.000Z",
       "firstSeenAt": "2026-09-23T11:33:35.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -10967,7 +10988,7 @@
       "rooms": 4,
       "receivedAt": "2026-09-25T09:56:10.000Z",
       "firstSeenAt": "2026-09-24T00:35:18.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -11034,7 +11055,7 @@
       "rooms": 4,
       "receivedAt": "2026-09-28T09:36:23.000Z",
       "firstSeenAt": "2026-09-24T11:22:11.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -11101,7 +11122,7 @@
       "rooms": 4,
       "receivedAt": "2026-09-24T11:31:57.000Z",
       "firstSeenAt": "2026-09-24T11:31:57.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -11168,7 +11189,7 @@
       "sourceUrl": "https://www.casa.it/immobili/54815387/",
       "status": "ACTIVE",
       "firstSeenAt": "2026-09-25T11:05:04.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "receivedAt": "2026-09-25T11:05:04.000Z",
       "priceHistory": [
         {
@@ -11234,7 +11255,7 @@
       "rooms": 1,
       "receivedAt": "2026-12-09T09:30:33.000Z",
       "firstSeenAt": "2026-09-25T09:56:10.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -11263,7 +11284,7 @@
       "sourceUrl": "https://www.idealista.it/immobile/34656166/",
       "status": "ACTIVE",
       "firstSeenAt": "2026-09-25T09:56:10.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "receivedAt": "2026-12-15T09:37:36.000Z",
       "priceHistory": [
         {
@@ -11284,7 +11305,7 @@
       "rooms": 3,
       "receivedAt": "2026-11-10T12:03:10.000Z",
       "firstSeenAt": "2026-09-26T10:39:31.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -11310,7 +11331,7 @@
       "rooms": 3,
       "receivedAt": "2026-12-04T09:39:13.000Z",
       "firstSeenAt": "2026-09-26T09:37:04.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -11336,7 +11357,7 @@
       "rooms": 2,
       "receivedAt": "2026-12-01T09:52:49.000Z",
       "firstSeenAt": "2026-09-26T09:37:04.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -11362,7 +11383,7 @@
       "rooms": 2,
       "receivedAt": "2026-12-01T09:52:49.000Z",
       "firstSeenAt": "2026-09-25T20:55:55.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -11388,7 +11409,7 @@
       "rooms": 2,
       "receivedAt": "2026-09-26T09:37:04.000Z",
       "firstSeenAt": "2026-09-26T09:37:04.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -11415,7 +11436,7 @@
       "rooms": 2,
       "receivedAt": "2026-09-26T09:37:04.000Z",
       "firstSeenAt": "2026-09-26T09:37:04.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -11442,7 +11463,7 @@
       "rooms": 1,
       "receivedAt": "2026-12-04T09:39:13.000Z",
       "firstSeenAt": "2026-09-26T09:37:04.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -11469,7 +11490,7 @@
       "id": "immobiliare-132885072",
       "location": "Bardonecchia",
       "firstSeenAt": "2026-09-27T04:06:35.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -11494,7 +11515,7 @@
       "id": "idealista-36956145",
       "location": "Bardonecchia",
       "firstSeenAt": "2026-09-27T00:55:59.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -11515,7 +11536,7 @@
       "id": "casa-54842063",
       "location": "Bardonecchia",
       "firstSeenAt": "2026-09-28T12:35:54.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -11581,7 +11602,7 @@
       "id": "idealista-36969702",
       "location": "Bardonecchia",
       "firstSeenAt": "2026-09-28T10:08:37.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -11647,7 +11668,7 @@
       "rooms": 3,
       "receivedAt": "2026-09-30T14:53:26.000Z",
       "firstSeenAt": "2026-09-30T14:53:26.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -11673,7 +11694,7 @@
       "rooms": 1,
       "receivedAt": "2026-12-15T09:37:36.000Z",
       "firstSeenAt": "2026-09-30T10:08:56.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -11701,7 +11722,7 @@
       "rooms": 2,
       "receivedAt": "2026-09-30T04:10:56.000Z",
       "firstSeenAt": "2026-09-30T04:10:56.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -11721,7 +11742,7 @@
       "sqm": 47,
       "receivedAt": "2026-09-29T19:13:39.000Z",
       "firstSeenAt": "2026-09-29T19:13:39.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -11742,7 +11763,7 @@
       "rooms": 3,
       "receivedAt": "2026-10-01T09:25:00.000Z",
       "firstSeenAt": "2026-10-01T09:25:00.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -11763,7 +11784,7 @@
       "rooms": 4,
       "receivedAt": "2026-10-03T09:55:38.000Z",
       "firstSeenAt": "2026-09-30T23:19:03.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -11784,7 +11805,7 @@
       "rooms": 2,
       "receivedAt": "2026-10-03T09:55:38.000Z",
       "firstSeenAt": "2026-10-03T09:55:38.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -11810,7 +11831,7 @@
       "rooms": 2,
       "receivedAt": "2026-10-03T09:55:38.000Z",
       "firstSeenAt": "2026-10-03T09:55:38.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -11831,7 +11852,7 @@
       "rooms": 2,
       "receivedAt": "2026-10-04T09:07:51.000Z",
       "firstSeenAt": "2026-10-04T09:07:51.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -11852,7 +11873,7 @@
       "rooms": 2,
       "receivedAt": "2026-10-04T09:07:51.000Z",
       "firstSeenAt": "2026-10-04T09:07:51.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -11873,7 +11894,7 @@
       "rooms": 1,
       "receivedAt": "2026-10-04T09:07:51.000Z",
       "firstSeenAt": "2026-10-04T09:07:51.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -11901,7 +11922,7 @@
       "rooms": 2,
       "receivedAt": "2026-10-05T06:46:35.000Z",
       "firstSeenAt": "2026-10-05T06:46:35.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -11928,7 +11949,7 @@
       "rooms": 2,
       "receivedAt": "2026-10-05T09:47:32.000Z",
       "firstSeenAt": "2026-10-05T09:47:32.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -11955,7 +11976,7 @@
       "rooms": 4,
       "receivedAt": "2026-10-05T09:47:32.000Z",
       "firstSeenAt": "2026-10-05T09:47:32.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -11976,7 +11997,7 @@
       "rooms": 2,
       "receivedAt": "2026-12-12T09:34:11.000Z",
       "firstSeenAt": "2026-10-05T11:05:46.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -12003,7 +12024,7 @@
       "rooms": 3,
       "receivedAt": "2026-10-06T09:56:51.000Z",
       "firstSeenAt": "2026-10-06T09:56:51.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -12031,7 +12052,7 @@
       "rooms": 3,
       "receivedAt": "2026-10-08T10:43:14.000Z",
       "firstSeenAt": "2026-10-06T10:56:32.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -12059,7 +12080,7 @@
       "rooms": 3,
       "receivedAt": "2026-10-06T04:09:24.000Z",
       "firstSeenAt": "2026-10-06T04:09:24.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -12086,7 +12107,7 @@
       "rooms": 2,
       "receivedAt": "2026-10-06T09:56:51.000Z",
       "firstSeenAt": "2026-10-06T09:56:51.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -12107,7 +12128,7 @@
       "rooms": 3,
       "receivedAt": "2026-10-06T09:56:51.000Z",
       "firstSeenAt": "2026-10-06T09:56:51.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -12137,7 +12158,7 @@
       "rooms": 2,
       "receivedAt": "2026-10-06T09:56:51.000Z",
       "firstSeenAt": "2026-10-06T09:56:51.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -12164,7 +12185,7 @@
       "rooms": 2,
       "receivedAt": "2026-10-18T10:27:15.000Z",
       "firstSeenAt": "2026-10-06T10:56:32.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -12191,7 +12212,7 @@
       "rooms": 4,
       "receivedAt": "2026-10-10T09:45:39.000Z",
       "firstSeenAt": "2026-10-06T23:23:52.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -12212,7 +12233,7 @@
       "rooms": 2,
       "receivedAt": "2026-10-07T10:21:16.000Z",
       "firstSeenAt": "2026-10-07T10:21:16.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -12233,7 +12254,7 @@
       "rooms": 2,
       "receivedAt": "2026-11-02T18:05:16.000Z",
       "firstSeenAt": "2026-10-07T10:21:16.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -12264,7 +12285,7 @@
       "rooms": 4,
       "receivedAt": "2026-10-07T10:21:16.000Z",
       "firstSeenAt": "2026-10-07T10:21:16.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -12285,7 +12306,7 @@
       "rooms": 3,
       "receivedAt": "2026-12-11T09:45:58.000Z",
       "firstSeenAt": "2026-10-07T12:45:15.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -12316,7 +12337,7 @@
       "rooms": 3,
       "receivedAt": "2026-12-11T09:59:55.000Z",
       "firstSeenAt": "2026-10-07T15:14:47.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -12347,7 +12368,7 @@
       "rooms": 4,
       "receivedAt": "2026-10-09T09:05:08.000Z",
       "firstSeenAt": "2026-10-08T00:33:04.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -12373,7 +12394,7 @@
       "rooms": 3,
       "receivedAt": "2026-10-10T09:45:39.000Z",
       "firstSeenAt": "2026-10-08T09:49:05.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -12400,7 +12421,7 @@
       "rooms": 1,
       "receivedAt": "2026-10-08T09:51:14.000Z",
       "firstSeenAt": "2026-10-08T09:51:14.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -12426,7 +12447,7 @@
       "rooms": 3,
       "receivedAt": "2026-10-08T09:51:14.000Z",
       "firstSeenAt": "2026-10-08T09:51:14.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -12447,7 +12468,7 @@
       "rooms": 2,
       "receivedAt": "2026-10-08T09:51:14.000Z",
       "firstSeenAt": "2026-10-08T09:51:14.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -12473,7 +12494,7 @@
       "rooms": 4,
       "receivedAt": "2026-10-24T11:11:55.000Z",
       "firstSeenAt": "2026-10-08T10:43:14.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -12499,7 +12520,7 @@
       "rooms": 3,
       "receivedAt": "2026-10-09T11:18:48.000Z",
       "firstSeenAt": "2026-10-08T13:44:14.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -12526,7 +12547,7 @@
       "rooms": 2,
       "receivedAt": "2026-10-09T09:05:08.000Z",
       "firstSeenAt": "2026-10-09T09:05:08.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -12553,7 +12574,7 @@
       "rooms": 2,
       "receivedAt": "2026-10-09T09:05:08.000Z",
       "firstSeenAt": "2026-10-09T09:05:08.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -12574,7 +12595,7 @@
       "rooms": 2,
       "receivedAt": "2026-10-09T13:23:42.000Z",
       "firstSeenAt": "2026-10-09T13:23:42.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -12595,7 +12616,7 @@
       "rooms": 4,
       "receivedAt": "2026-10-13T08:08:28.000Z",
       "firstSeenAt": "2026-10-09T23:52:45.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -12616,7 +12637,7 @@
       "rooms": 2,
       "receivedAt": "2026-10-10T11:12:43.000Z",
       "firstSeenAt": "2026-10-10T11:12:43.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -12645,7 +12666,7 @@
       "rooms": 2,
       "receivedAt": "2026-10-17T08:09:24.000Z",
       "firstSeenAt": "2026-10-10T11:25:41.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -12674,7 +12695,7 @@
       "rooms": 2,
       "receivedAt": "2026-10-11T10:18:20.000Z",
       "firstSeenAt": "2026-10-10T11:30:22.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -12703,7 +12724,7 @@
       "rooms": 3,
       "receivedAt": "2026-10-11T08:31:21.000Z",
       "firstSeenAt": "2026-10-11T08:31:21.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -12729,7 +12750,7 @@
       "rooms": 2,
       "receivedAt": "2026-10-11T08:31:21.000Z",
       "firstSeenAt": "2026-10-11T08:31:21.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -12750,7 +12771,7 @@
       "rooms": 2,
       "receivedAt": "2026-10-12T07:37:06.000Z",
       "firstSeenAt": "2026-10-12T07:37:06.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -12778,7 +12799,7 @@
       "rooms": 3,
       "receivedAt": "2026-10-12T07:37:06.000Z",
       "firstSeenAt": "2026-10-12T07:37:06.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -12804,7 +12825,7 @@
       "rooms": 1,
       "receivedAt": "2026-10-30T06:52:15.000Z",
       "firstSeenAt": "2026-10-12T07:37:06.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -12834,7 +12855,7 @@
       "rooms": 3,
       "receivedAt": "2026-10-13T08:08:28.000Z",
       "firstSeenAt": "2026-10-12T07:03:58.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -12900,7 +12921,7 @@
       "rooms": 3,
       "receivedAt": "2026-10-13T15:26:49.000Z",
       "firstSeenAt": "2026-10-13T15:26:49.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -12927,7 +12948,7 @@
       "rooms": 3,
       "receivedAt": "2026-10-17T10:42:53.000Z",
       "firstSeenAt": "2026-10-14T10:43:57.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -12954,7 +12975,7 @@
       "rooms": 3,
       "receivedAt": "2026-10-14T08:14:51.000Z",
       "firstSeenAt": "2026-10-13T17:04:24.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -12981,7 +13002,7 @@
       "rooms": 4,
       "receivedAt": "2026-10-18T08:51:51.000Z",
       "firstSeenAt": "2026-10-14T00:02:53.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -13002,7 +13023,7 @@
       "rooms": 3,
       "receivedAt": "2026-11-24T09:29:17.000Z",
       "firstSeenAt": "2026-10-14T08:14:51.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -13033,7 +13054,7 @@
       "rooms": 4,
       "receivedAt": "2026-10-14T08:14:51.000Z",
       "firstSeenAt": "2026-10-14T08:14:51.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -13059,7 +13080,7 @@
       "rooms": 3,
       "receivedAt": "2026-10-20T08:10:38.000Z",
       "firstSeenAt": "2026-10-16T14:19:18.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -13086,7 +13107,7 @@
       "rooms": 3,
       "receivedAt": "2026-10-17T10:42:53.000Z",
       "firstSeenAt": "2026-10-16T13:47:48.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -13113,7 +13134,7 @@
       "rooms": 5,
       "receivedAt": "2026-10-16T13:15:52.000Z",
       "firstSeenAt": "2026-10-16T13:15:52.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -13134,7 +13155,7 @@
       "rooms": 3,
       "receivedAt": "2026-10-16T13:13:21.000Z",
       "firstSeenAt": "2026-10-16T13:13:21.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -13161,7 +13182,7 @@
       "rooms": 1,
       "receivedAt": "2026-10-16T12:54:48.000Z",
       "firstSeenAt": "2026-10-16T12:54:48.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -13189,7 +13210,7 @@
       "rooms": 3,
       "receivedAt": "2026-10-16T11:04:25.000Z",
       "firstSeenAt": "2026-10-16T11:04:25.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -13216,7 +13237,7 @@
       "rooms": 3,
       "receivedAt": "2026-10-20T08:10:38.000Z",
       "firstSeenAt": "2026-10-16T10:45:27.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -13243,7 +13264,7 @@
       "rooms": 3,
       "receivedAt": "2026-10-19T10:43:06.000Z",
       "firstSeenAt": "2026-10-17T10:42:53.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -13270,7 +13291,7 @@
       "rooms": 1,
       "receivedAt": "2026-10-28T11:58:07.000Z",
       "firstSeenAt": "2026-10-18T14:22:46.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -13301,7 +13322,7 @@
       "rooms": 1,
       "receivedAt": "2026-10-23T08:05:22.000Z",
       "firstSeenAt": "2026-10-18T14:19:33.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -13332,7 +13353,7 @@
       "rooms": 1,
       "receivedAt": "2026-10-18T10:39:41.000Z",
       "firstSeenAt": "2026-10-18T10:39:41.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -13363,7 +13384,7 @@
       "rooms": 4,
       "receivedAt": "2026-10-20T08:10:38.000Z",
       "firstSeenAt": "2026-10-17T22:59:23.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -13384,7 +13405,7 @@
       "rooms": 2,
       "receivedAt": "2026-10-19T06:13:43.000Z",
       "firstSeenAt": "2026-10-19T06:13:43.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -13405,7 +13426,7 @@
       "rooms": 4,
       "receivedAt": "2026-10-21T08:13:41.000Z",
       "firstSeenAt": "2026-10-19T00:09:09.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -13426,7 +13447,7 @@
       "rooms": 4,
       "receivedAt": "2026-10-21T08:13:41.000Z",
       "firstSeenAt": "2026-10-21T08:13:41.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -13447,7 +13468,7 @@
       "rooms": 4,
       "receivedAt": "2026-10-24T08:03:17.000Z",
       "firstSeenAt": "2026-10-22T23:22:16.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -13468,7 +13489,7 @@
       "rooms": 4,
       "receivedAt": "2026-10-24T00:17:31.000Z",
       "firstSeenAt": "2026-10-24T00:17:31.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -13489,7 +13510,7 @@
       "rooms": 1,
       "receivedAt": "2026-10-25T08:57:47.000Z",
       "firstSeenAt": "2026-10-25T08:57:47.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -13517,7 +13538,7 @@
       "id": "casa-55104318",
       "location": "Bardonecchia",
       "firstSeenAt": "2026-10-30T11:55:38.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -13544,7 +13565,7 @@
       "id": "idealista-37314209",
       "location": "Bardonecchia",
       "firstSeenAt": "2026-10-30T00:06:26.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -13571,7 +13592,7 @@
       "id": "immobiliare-134130327",
       "location": "Bardonecchia",
       "firstSeenAt": "2026-10-29T15:37:36.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -13598,7 +13619,7 @@
       "id": "idealista-34368311",
       "location": "Bardonecchia",
       "firstSeenAt": "2026-11-01T08:50:19.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -13626,7 +13647,7 @@
       "id": "idealista-36372946",
       "location": "Bardonecchia",
       "firstSeenAt": "2026-11-01T08:50:19.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -13647,7 +13668,7 @@
       "id": "casa-55119383",
       "location": "Bardonecchia",
       "firstSeenAt": "2026-11-02T10:28:34.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -13673,7 +13694,7 @@
       "id": "idealista-34399832",
       "location": "Bardonecchia",
       "firstSeenAt": "2026-11-02T10:25:00.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -13699,7 +13720,7 @@
       "id": "idealista-35116183",
       "location": "Bardonecchia",
       "firstSeenAt": "2026-11-02T08:43:31.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -13726,7 +13747,7 @@
       "id": "idealista-33797111",
       "location": "Bardonecchia",
       "firstSeenAt": "2026-11-02T08:43:31.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -13754,7 +13775,7 @@
       "rooms": 2,
       "receivedAt": "2026-11-03T12:03:32.000Z",
       "firstSeenAt": "2026-11-02T21:32:27.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -13781,7 +13802,7 @@
       "rooms": 1,
       "receivedAt": "2026-11-03T12:03:32.000Z",
       "firstSeenAt": "2026-11-02T18:50:26.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -13807,7 +13828,7 @@
       "rooms": 2,
       "receivedAt": "2026-11-03T12:03:32.000Z",
       "firstSeenAt": "2026-11-02T18:28:14.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -13833,7 +13854,7 @@
       "rooms": 2,
       "receivedAt": "2026-11-05T09:11:46.000Z",
       "firstSeenAt": "2026-11-02T21:30:38.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -13860,7 +13881,7 @@
       "rooms": 1,
       "receivedAt": "2026-11-05T09:11:46.000Z",
       "firstSeenAt": "2026-11-02T18:36:41.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -13886,7 +13907,7 @@
       "rooms": 2,
       "receivedAt": "2026-11-05T09:11:46.000Z",
       "firstSeenAt": "2026-11-02T18:12:22.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -13912,7 +13933,7 @@
       "rooms": 2,
       "receivedAt": "2026-11-02T21:14:35.000Z",
       "firstSeenAt": "2026-11-02T21:14:35.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -13939,7 +13960,7 @@
       "rooms": 3,
       "receivedAt": "2026-11-06T14:25:27.000Z",
       "firstSeenAt": "2026-11-06T14:25:27.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -14005,7 +14026,7 @@
       "rooms": 8,
       "receivedAt": "2026-11-12T09:10:07.000Z",
       "firstSeenAt": "2026-11-07T09:17:05.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -14031,7 +14052,7 @@
       "rooms": 8,
       "receivedAt": "2026-11-07T11:17:22.000Z",
       "firstSeenAt": "2026-11-07T09:19:26.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -14057,7 +14078,7 @@
       "rooms": 3,
       "receivedAt": "2026-11-25T09:50:41.000Z",
       "firstSeenAt": "2026-11-09T09:01:10.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -14084,7 +14105,7 @@
       "rooms": 2,
       "receivedAt": "2026-12-01T09:51:45.000Z",
       "firstSeenAt": "2026-11-09T09:01:08.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -14110,7 +14131,7 @@
       "rooms": 2,
       "receivedAt": "2026-11-14T09:59:50.000Z",
       "firstSeenAt": "2026-11-09T09:15:08.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -14136,7 +14157,7 @@
       "rooms": 3,
       "receivedAt": "2026-11-12T09:10:07.000Z",
       "firstSeenAt": "2026-11-10T09:02:21.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -14163,7 +14184,7 @@
       "rooms": 2,
       "receivedAt": "2026-11-16T08:41:52.000Z",
       "firstSeenAt": "2026-11-10T16:31:04.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -14192,7 +14213,7 @@
       "rooms": 2,
       "receivedAt": "2026-11-10T16:19:24.000Z",
       "firstSeenAt": "2026-11-10T16:19:24.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -14221,7 +14242,7 @@
       "rooms": 3,
       "receivedAt": "2026-11-11T19:35:00.000Z",
       "firstSeenAt": "2026-11-11T19:35:00.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -14242,7 +14263,7 @@
       "rooms": 1,
       "receivedAt": "2026-11-18T09:17:30.000Z",
       "firstSeenAt": "2026-11-12T16:12:19.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -14270,7 +14291,7 @@
       "rooms": 1,
       "receivedAt": "2026-11-12T16:14:07.000Z",
       "firstSeenAt": "2026-11-12T16:14:07.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -14298,7 +14319,7 @@
       "rooms": 1,
       "receivedAt": "2026-11-19T11:56:40.000Z",
       "firstSeenAt": "2026-11-12T16:14:13.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -14326,7 +14347,7 @@
       "rooms": 5,
       "receivedAt": "2026-11-13T19:20:05.000Z",
       "firstSeenAt": "2026-11-13T19:20:05.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -14347,7 +14368,7 @@
       "rooms": 2,
       "receivedAt": "2026-11-13T19:56:13.000Z",
       "firstSeenAt": "2026-11-13T19:56:13.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -14375,7 +14396,7 @@
       "rooms": 2,
       "receivedAt": "2026-11-16T14:35:39.000Z",
       "firstSeenAt": "2026-11-16T14:35:39.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -14403,7 +14424,7 @@
       "rooms": 2,
       "receivedAt": "2026-11-24T09:29:17.000Z",
       "firstSeenAt": "2026-11-16T14:40:22.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -14431,7 +14452,7 @@
       "rooms": 2,
       "receivedAt": "2026-12-10T11:06:30.000Z",
       "firstSeenAt": "2026-11-16T14:40:50.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -14459,7 +14480,7 @@
       "rooms": 2,
       "receivedAt": "2026-11-27T09:50:46.000Z",
       "firstSeenAt": "2026-11-27T09:50:46.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -14480,7 +14501,7 @@
       "rooms": 5,
       "receivedAt": "2026-11-27T14:50:24.000Z",
       "firstSeenAt": "2026-11-27T14:50:24.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -14501,7 +14522,7 @@
       "rooms": 3,
       "receivedAt": "2026-12-10T10:06:41.000Z",
       "firstSeenAt": "2026-11-29T08:00:38.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -14528,7 +14549,7 @@
       "rooms": 3,
       "receivedAt": "2026-11-30T09:25:22.000Z",
       "firstSeenAt": "2026-11-29T09:39:17.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -14555,7 +14576,7 @@
       "rooms": 3,
       "receivedAt": "2026-11-29T08:03:16.000Z",
       "firstSeenAt": "2026-11-29T08:03:16.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -14582,7 +14603,7 @@
       "rooms": 2,
       "receivedAt": "2026-11-30T14:50:23.000Z",
       "firstSeenAt": "2026-11-30T14:50:23.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -14609,7 +14630,7 @@
       "rooms": 2,
       "receivedAt": "2026-11-30T18:05:53.000Z",
       "firstSeenAt": "2026-11-30T18:05:53.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -14636,7 +14657,7 @@
       "rooms": 2,
       "receivedAt": "2026-11-30T18:09:36.000Z",
       "firstSeenAt": "2026-11-30T18:09:36.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -14663,7 +14684,7 @@
       "rooms": 2,
       "receivedAt": "2026-12-11T09:45:58.000Z",
       "firstSeenAt": "2026-12-01T16:39:01.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -14690,7 +14711,7 @@
       "rooms": 2,
       "receivedAt": "2026-12-10T11:06:30.000Z",
       "firstSeenAt": "2026-12-01T16:44:52.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -14717,7 +14738,7 @@
       "rooms": 2,
       "receivedAt": "2026-12-01T16:59:39.000Z",
       "firstSeenAt": "2026-12-01T16:59:39.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -14744,7 +14765,7 @@
       "rooms": 2,
       "receivedAt": "2026-12-05T09:47:17.000Z",
       "firstSeenAt": "2026-12-03T14:51:37.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -14770,7 +14791,7 @@
       "rooms": 2,
       "receivedAt": "2026-12-14T09:34:42.000Z",
       "firstSeenAt": "2026-12-03T15:05:33.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -14796,7 +14817,7 @@
       "rooms": 3,
       "receivedAt": "2026-12-03T14:51:33.000Z",
       "firstSeenAt": "2026-12-03T14:51:33.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -14824,7 +14845,7 @@
       "rooms": 3,
       "receivedAt": "2026-12-03T15:05:09.000Z",
       "firstSeenAt": "2026-12-03T15:05:09.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -14852,7 +14873,7 @@
       "rooms": 2,
       "receivedAt": "2026-12-05T09:47:17.000Z",
       "firstSeenAt": "2026-12-03T14:51:35.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -14880,7 +14901,7 @@
       "rooms": 2,
       "receivedAt": "2026-12-10T10:06:41.000Z",
       "firstSeenAt": "2026-12-03T15:05:09.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -14908,7 +14929,7 @@
       "rooms": 3,
       "receivedAt": "2026-12-03T13:18:29.000Z",
       "firstSeenAt": "2026-12-03T13:18:29.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -14935,7 +14956,7 @@
       "rooms": 3,
       "receivedAt": "2026-12-04T09:46:00.000Z",
       "firstSeenAt": "2026-12-03T17:15:24.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -14962,7 +14983,7 @@
       "rooms": 3,
       "receivedAt": "2026-12-16T09:42:24.000Z",
       "firstSeenAt": "2026-12-03T17:08:32.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -14989,7 +15010,7 @@
       "rooms": 5,
       "receivedAt": "2026-12-04T10:58:10.000Z",
       "firstSeenAt": "2026-12-04T10:58:10.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -15010,7 +15031,7 @@
       "rooms": 3,
       "receivedAt": "2026-12-04T17:13:56.000Z",
       "firstSeenAt": "2026-12-04T17:13:56.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -15037,7 +15058,7 @@
       "rooms": 3,
       "receivedAt": "2026-12-06T09:09:25.000Z",
       "firstSeenAt": "2026-12-04T17:38:32.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -15064,7 +15085,7 @@
       "rooms": 3,
       "receivedAt": "2026-12-14T09:34:42.000Z",
       "firstSeenAt": "2026-12-04T17:43:44.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -15091,7 +15112,7 @@
       "rooms": 4,
       "receivedAt": "2026-12-12T09:34:11.000Z",
       "firstSeenAt": "2026-12-08T09:24:56.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -15117,7 +15138,7 @@
       "rooms": 4,
       "receivedAt": "2026-12-08T09:35:55.000Z",
       "firstSeenAt": "2026-12-08T09:35:55.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -15143,7 +15164,7 @@
       "rooms": 2,
       "receivedAt": "2026-12-09T09:20:34.000Z",
       "firstSeenAt": "2026-12-08T15:53:27.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -15164,7 +15185,7 @@
       "rooms": 3,
       "receivedAt": "2026-12-10T11:06:30.000Z",
       "firstSeenAt": "2026-12-09T12:52:24.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -15191,7 +15212,7 @@
       "rooms": 3,
       "receivedAt": "2026-12-14T09:34:42.000Z",
       "firstSeenAt": "2026-12-09T11:36:23.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -15218,7 +15239,7 @@
       "rooms": 2,
       "receivedAt": "2026-12-09T09:30:33.000Z",
       "firstSeenAt": "2026-12-09T09:30:33.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -15239,7 +15260,7 @@
       "rooms": 2,
       "receivedAt": "2026-12-10T10:06:41.000Z",
       "firstSeenAt": "2026-12-09T08:28:20.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -15260,7 +15281,7 @@
       "rooms": 4,
       "receivedAt": "2026-12-12T09:32:28.000Z",
       "firstSeenAt": "2026-12-11T08:35:34.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -15287,7 +15308,7 @@
       "rooms": 4,
       "receivedAt": "2026-12-13T09:26:42.000Z",
       "firstSeenAt": "2026-12-11T08:31:34.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -15314,7 +15335,7 @@
       "rooms": 4,
       "receivedAt": "2026-12-11T08:23:21.000Z",
       "firstSeenAt": "2026-12-11T08:23:21.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -15341,7 +15362,7 @@
       "rooms": 3,
       "receivedAt": "2026-12-11T17:42:42.000Z",
       "firstSeenAt": "2026-12-11T17:42:42.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -15371,7 +15392,7 @@
       "rooms": 3,
       "receivedAt": "2026-12-15T09:37:36.000Z",
       "firstSeenAt": "2026-12-12T17:01:35.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -15401,7 +15422,7 @@
       "rooms": 3,
       "receivedAt": "2026-12-13T09:19:45.000Z",
       "firstSeenAt": "2026-12-12T17:03:11.000Z",
-      "lastSeenAt": "2026-12-19T05:13:49.554Z",
+      "lastSeenAt": "2026-12-19T12:09:00.029Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
@@ -15417,27 +15438,6 @@
         "Immobiliare.it",
         "Idealista",
         "Casa.it"
-      ]
-    },
-    {
-      "id": "subito-657203379",
-      "externalId": "657203379",
-      "title": "Appartamento Bardonecchia [BD36VRG]",
-      "location": "Bardonecchia",
-      "price": 170000,
-      "firstSeenAt": "2026-12-15T11:26:59.396Z",
-      "lastSeenAt": "2026-12-18T23:42:33.545Z",
-      "sellerType": "Agenzia",
-      "source": "Subito.it",
-      "sourceUrl": "https://www.subito.it/appartamenti/appartamento-bardonecchia-bd36vrg-torino-657203379.htm",
-      "sqm": 95,
-      "rooms": 5,
-      "status": "REMOVED",
-      "priceHistory": [
-        {
-          "price": 170000,
-          "capturedAt": "2026-12-15T11:26:59.396Z"
-        }
       ]
     },
     {
@@ -15462,37 +15462,37 @@
       ]
     }
   ],
-  "refreshedAt": "2026-12-19T05:13:49.554Z",
+  "refreshedAt": "2026-12-19T12:09:00.029Z",
   "providerStatus": {
     "casa": {
       "ok": false,
-      "checkedAt": "2026-12-19T05:13:49.554Z",
+      "checkedAt": "2026-12-19T12:09:00.029Z",
       "message": "Casa.it public access declined (403)"
     },
     "idealista": {
       "ok": false,
-      "checkedAt": "2026-12-19T05:13:49.554Z",
+      "checkedAt": "2026-12-19T12:09:00.029Z",
       "message": "Idealista public access declined (403)"
     },
     "subito": {
       "ok": true,
-      "checkedAt": "2026-12-19T05:13:49.554Z",
-      "count": 11
+      "checkedAt": "2026-12-19T12:09:00.029Z",
+      "count": 12
     },
     "bakeca": {
       "ok": false,
-      "checkedAt": "2026-12-19T05:13:49.554Z",
+      "checkedAt": "2026-12-19T12:09:00.029Z",
       "message": "Bakeca.it public access declined (403)"
     },
     "bootstrap": {
       "ok": true,
-      "checkedAt": "2026-12-19T05:13:49.554Z",
+      "checkedAt": "2026-12-19T12:09:00.029Z",
       "count": 521,
       "message": "Fonti: Casa.it (155), Idealista (152), Immobiliare.it (214)"
     },
     "immobiliare-public": {
       "ok": true,
-      "checkedAt": "2026-12-19T05:13:49.554Z",
+      "checkedAt": "2026-12-19T12:09:00.029Z",
       "count": 214,
       "message": "Dati disponibili dal bootstrap"
     },
