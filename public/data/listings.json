@@ -2356,7 +2356,7 @@
         }
       ],
       "sqm": 45,
-      "receivedAt": "2026-11-19T11:56:40.000Z",
+      "receivedAt": "2026-12-18T09:39:20.000Z",
       "duplicateGroupId": "20d036d86a",
       "duplicateSources": [
         "Casa.it",
@@ -14709,7 +14709,7 @@
       "price": 154000,
       "sqm": 53,
       "rooms": 2,
-      "receivedAt": "2026-12-10T11:06:30.000Z",
+      "receivedAt": "2026-12-19T09:35:19.000Z",
       "firstSeenAt": "2026-12-01T16:44:52.000Z",
       "lastSeenAt": "2026-12-21T15:23:47.042Z",
       "status": "ACTIVE",
@@ -14871,7 +14871,7 @@
       "price": 215000,
       "sqm": 71,
       "rooms": 2,
-      "receivedAt": "2026-12-05T09:47:17.000Z",
+      "receivedAt": "2026-12-19T17:03:15.000Z",
       "firstSeenAt": "2026-12-03T14:51:35.000Z",
       "lastSeenAt": "2026-12-21T15:23:47.042Z",
       "status": "ACTIVE",
@@ -14899,7 +14899,7 @@
       "price": 215000,
       "sqm": 71,
       "rooms": 2,
-      "receivedAt": "2026-12-10T10:06:41.000Z",
+      "receivedAt": "2026-12-20T09:42:53.000Z",
       "firstSeenAt": "2026-12-03T15:05:09.000Z",
       "lastSeenAt": "2026-12-21T15:23:47.042Z",
       "status": "ACTIVE",
@@ -15279,7 +15279,7 @@
       "price": 215000,
       "sqm": 110,
       "rooms": 4,
-      "receivedAt": "2026-12-12T09:32:28.000Z",
+      "receivedAt": "2026-12-18T09:39:20.000Z",
       "firstSeenAt": "2026-12-11T08:35:34.000Z",
       "lastSeenAt": "2026-12-21T15:23:47.042Z",
       "status": "ACTIVE",
@@ -15460,6 +15460,245 @@
           "capturedAt": "2026-12-11T23:31:38.368Z"
         }
       ]
+    },
+    {
+      "id": "casa-55471894",
+      "externalId": "55471894",
+      "title": "Appartamento in vendita in Via Fiume 6, Centro, Bardonecchia (TO)",
+      "location": "Bardonecchia",
+      "source": "Casa.it",
+      "sourceUrl": "https://www.casa.it/immobili/55471894/",
+      "price": 135000,
+      "sqm": 70,
+      "rooms": 2,
+      "receivedAt": "2026-12-18T09:39:20.000Z",
+      "firstSeenAt": "2026-12-17T16:18:28.000Z",
+      "lastSeenAt": "2026-12-18T09:39:20.000Z",
+      "status": "NEW",
+      "priceHistory": [
+        {
+          "price": 135000,
+          "capturedAt": "2026-12-18T09:39:20.000Z"
+        }
+      ],
+      "duplicateGroupId": "6dfcf22160",
+      "duplicateSources": [
+        "Casa.it",
+        "Idealista",
+        "Immobiliare.it"
+      ]
+    },
+    {
+      "id": "casa-55473192",
+      "externalId": "55473192",
+      "title": "Appartamento in vendita in Via Fiume 6, Centro, Bardonecchia (TO)",
+      "location": "Bardonecchia",
+      "source": "Casa.it",
+      "sourceUrl": "https://www.casa.it/immobili/55473192/",
+      "price": 145000,
+      "sqm": 70,
+      "rooms": 2,
+      "receivedAt": "2026-12-18T09:39:20.000Z",
+      "firstSeenAt": "2026-12-17T18:20:20.000Z",
+      "lastSeenAt": "2026-12-18T09:39:20.000Z",
+      "status": "NEW",
+      "priceHistory": [
+        {
+          "price": 145000,
+          "capturedAt": "2026-12-18T09:39:20.000Z"
+        }
+      ],
+      "duplicateGroupId": "4ae9c3d4aa",
+      "duplicateSources": [
+        "Casa.it",
+        "Idealista"
+      ]
+    },
+    {
+      "id": "casa-55484129",
+      "externalId": "55484129",
+      "title": "Appartamento in vendita in Viale della Vittoria 21, Centro, Bardonecchia (TO)",
+      "location": "Bardonecchia",
+      "source": "Casa.it",
+      "sourceUrl": "https://www.casa.it/immobili/55484129/",
+      "price": 134000,
+      "sqm": 40,
+      "rooms": 2,
+      "receivedAt": "2026-12-20T09:16:57.000Z",
+      "firstSeenAt": "2026-12-18T15:36:17.000Z",
+      "lastSeenAt": "2026-12-20T09:16:57.000Z",
+      "status": "NEW",
+      "priceHistory": [
+        {
+          "price": 134000,
+          "capturedAt": "2026-12-20T09:16:57.000Z"
+        }
+      ],
+      "duplicateGroupId": "acae02cace",
+      "duplicateSources": [
+        "Casa.it",
+        "Idealista",
+        "Immobiliare.it"
+      ]
+    },
+    {
+      "id": "idealista-37847766",
+      "externalId": "37847766",
+      "title": "Bilocale in Via Fiume, 6, Bardonecchia",
+      "location": "Bardonecchia",
+      "source": "Idealista",
+      "sourceUrl": "https://www.idealista.it/immobile/37847766/",
+      "price": 135000,
+      "sqm": 70,
+      "rooms": 2,
+      "receivedAt": "2026-12-19T09:43:31.000Z",
+      "firstSeenAt": "2026-12-17T16:08:07.000Z",
+      "lastSeenAt": "2026-12-19T09:43:31.000Z",
+      "status": "NEW",
+      "priceHistory": [
+        {
+          "price": 135000,
+          "capturedAt": "2026-12-19T09:43:31.000Z"
+        }
+      ],
+      "duplicateGroupId": "6dfcf22160",
+      "duplicateSources": [
+        "Casa.it",
+        "Idealista",
+        "Immobiliare.it"
+      ]
+    },
+    {
+      "id": "idealista-37849070",
+      "externalId": "37849070",
+      "title": "Bilocale in Via Fiume, 6, Bardonecchia",
+      "location": "Bardonecchia",
+      "source": "Idealista",
+      "sourceUrl": "https://www.idealista.it/immobile/37849070/",
+      "price": 145000,
+      "sqm": 70,
+      "rooms": 2,
+      "receivedAt": "2026-12-19T09:43:31.000Z",
+      "firstSeenAt": "2026-12-17T17:33:53.000Z",
+      "lastSeenAt": "2026-12-19T09:43:31.000Z",
+      "status": "NEW",
+      "priceHistory": [
+        {
+          "price": 145000,
+          "capturedAt": "2026-12-19T09:43:31.000Z"
+        }
+      ],
+      "duplicateGroupId": "4ae9c3d4aa",
+      "duplicateSources": [
+        "Casa.it",
+        "Idealista"
+      ]
+    },
+    {
+      "id": "idealista-37864334",
+      "externalId": "37864334",
+      "title": "Bilocale in Viale della Vittoria, 21, Bardonecchia",
+      "location": "Bardonecchia",
+      "source": "Idealista",
+      "sourceUrl": "https://www.idealista.it/immobile/37864334/",
+      "price": 134000,
+      "sqm": 40,
+      "rooms": 2,
+      "receivedAt": "2026-12-21T10:15:25.000Z",
+      "firstSeenAt": "2026-12-18T15:34:09.000Z",
+      "lastSeenAt": "2026-12-21T10:15:25.000Z",
+      "status": "NEW",
+      "priceHistory": [
+        {
+          "price": 134000,
+          "capturedAt": "2026-12-21T10:15:25.000Z"
+        }
+      ],
+      "duplicateGroupId": "acae02cace",
+      "duplicateSources": [
+        "Casa.it",
+        "Idealista",
+        "Immobiliare.it"
+      ]
+    },
+    {
+      "id": "immobiliare-135744403",
+      "externalId": "135744403",
+      "title": "Bilocale via Fiume 6, Centro, Bardonecchia",
+      "location": "Bardonecchia",
+      "source": "Immobiliare.it",
+      "sourceUrl": "https://www.immobiliare.it/annunci/135744403/",
+      "price": 135000,
+      "sqm": 70,
+      "rooms": 2,
+      "receivedAt": "2026-12-17T16:07:46.000Z",
+      "firstSeenAt": "2026-12-17T16:07:46.000Z",
+      "lastSeenAt": "2026-12-18T00:00:00.000Z",
+      "status": "NEW",
+      "priceHistory": [
+        {
+          "price": 129000,
+          "capturedAt": "2026-12-17T16:07:46.000Z"
+        },
+        {
+          "price": 135000,
+          "capturedAt": "2026-12-18T00:00:00.000Z"
+        }
+      ],
+      "duplicateGroupId": "6dfcf22160",
+      "duplicateSources": [
+        "Casa.it",
+        "Idealista",
+        "Immobiliare.it"
+      ]
+    },
+    {
+      "id": "immobiliare-135778429",
+      "externalId": "135778429",
+      "title": "Monolocale viale della Vittoria 21, Centro, Bardonecchia",
+      "location": "Bardonecchia",
+      "source": "Immobiliare.it",
+      "sourceUrl": "https://www.immobiliare.it/annunci/135778429/",
+      "price": 134000,
+      "sqm": 40,
+      "rooms": 1,
+      "receivedAt": "2026-12-18T15:34:44.000Z",
+      "firstSeenAt": "2026-12-18T15:34:44.000Z",
+      "lastSeenAt": "2026-12-18T15:34:44.000Z",
+      "status": "NEW",
+      "priceHistory": [
+        {
+          "price": 134000,
+          "capturedAt": "2026-12-18T15:34:44.000Z"
+        }
+      ],
+      "duplicateGroupId": "acae02cace",
+      "duplicateSources": [
+        "Casa.it",
+        "Idealista",
+        "Immobiliare.it"
+      ]
+    },
+    {
+      "id": "immobiliare-135821325",
+      "externalId": "135821325",
+      "title": "Bilocale via Montello 7, Centro, Bardonecchia",
+      "location": "Bardonecchia",
+      "source": "Immobiliare.it",
+      "sourceUrl": "https://www.immobiliare.it/annunci/135821325/",
+      "price": 258000,
+      "sqm": 47,
+      "rooms": 2,
+      "receivedAt": "2026-12-20T20:48:30.000Z",
+      "firstSeenAt": "2026-12-20T20:48:30.000Z",
+      "lastSeenAt": "2026-12-20T20:48:30.000Z",
+      "status": "NEW",
+      "priceHistory": [
+        {
+          "price": 258000,
+          "capturedAt": "2026-12-20T20:48:30.000Z"
+        }
+      ]
     }
   ],
   "refreshedAt": "2026-12-21T15:23:47.042Z",
@@ -15498,10 +15737,10 @@
     },
     "emailAlerts": {
       "ok": true,
-      "checkedAt": "2026-12-16T11:23:13.000Z",
-      "count": 2,
+      "checkedAt": "2026-12-21T10:15:25.000Z",
+      "count": 14,
       "unresolved": 0,
-      "message": "2 annunci importati o aggiornati da 3 alert Gmail; 3 esclusi o senza dati idonei; 0 non risolti"
+      "message": "14 annunci importati o aggiornati da 22 alert Gmail; 15 esclusi o senza dati idonei; 0 non risolti"
     }
   }
 }
