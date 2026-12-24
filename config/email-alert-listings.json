@@ -7433,8 +7433,8 @@
     "sourceUrl": "https://www.casa.it/immobili/55513074/",
     "status": "NEW",
     "firstSeenAt": "2026-12-23T10:05:34.000Z",
-    "lastSeenAt": "2026-12-23T10:05:34.000Z",
-    "receivedAt": "2026-12-23T10:05:34.000Z",
+    "lastSeenAt": "2026-12-24T09:42:19.000Z",
+    "receivedAt": "2026-12-24T09:42:19.000Z",
     "priceHistory": [
       {
         "price": 228000,
@@ -7454,12 +7454,35 @@
     "sourceUrl": "https://www.idealista.it/immobile/37912516/",
     "status": "NEW",
     "firstSeenAt": "2026-12-23T10:05:50.000Z",
-    "lastSeenAt": "2026-12-23T10:05:50.000Z",
-    "receivedAt": "2026-12-23T10:05:50.000Z",
+    "lastSeenAt": "2026-12-24T09:33:18.000Z",
+    "receivedAt": "2026-12-24T09:33:18.000Z",
     "priceHistory": [
       {
         "price": 228000,
         "capturedAt": "2026-12-23T10:05:50.000Z"
+      }
+    ]
+  },
+  {
+    "id": "immobiliare-135891765",
+    "externalId": "135891765",
+    "source": "Immobiliare.it",
+    "title": "Appartamento primo piano, Centro, Bardonecchia",
+    "location": "Bardonecchia",
+    "price": 228000,
+    "sqm": 70,
+    "rooms": 3,
+    "bathrooms": 2,
+    "floor": "1",
+    "sourceUrl": "https://www.immobiliare.it/annunci/135891765/",
+    "status": "NEW",
+    "firstSeenAt": "2026-12-24T05:10:13.000Z",
+    "lastSeenAt": "2026-12-24T05:10:13.000Z",
+    "receivedAt": "2026-12-24T05:10:13.000Z",
+    "priceHistory": [
+      {
+        "price": 228000,
+        "capturedAt": "2026-12-24T05:10:13.000Z"
       }
     ]
   }
