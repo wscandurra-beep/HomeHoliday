@@ -7053,11 +7053,11 @@
       "externalId": "130141466",
       "title": "Monolocale viale della Vittoria 67, Centro, Bardonecchia",
       "location": "Bardonecchia",
-      "price": 78000,
+      "price": 65000,
       "sellerType": "Agenzia",
       "source": "Immobiliare.it",
       "sourceUrl": "https://www.immobiliare.it/annunci/130141466/",
-      "status": "ACTIVE",
+      "status": "UPDATED",
       "rooms": 1,
       "sqm": 25,
       "firstSeenAt": "2026-12-08T18:27:35.719Z",
@@ -7070,9 +7070,13 @@
         {
           "price": 78000,
           "capturedAt": "2026-12-09T20:59:52.381Z"
+        },
+        {
+          "price": 65000,
+          "capturedAt": "2026-12-26T10:25:13.000Z"
         }
       ],
-      "receivedAt": "2026-10-15T10:34:45.000Z"
+      "receivedAt": "2026-12-26T10:25:13.000Z"
     },
     {
       "id": "immobiliare-131484654",

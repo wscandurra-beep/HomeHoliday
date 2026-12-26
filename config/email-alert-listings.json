@@ -5081,17 +5081,21 @@
     "location": "Bardonecchia",
     "source": "Immobiliare.it",
     "sourceUrl": "https://www.immobiliare.it/annunci/130141466/",
-    "price": 78000,
+    "price": 65000,
     "sqm": 25,
     "rooms": 1,
-    "receivedAt": "2026-10-15T10:34:45.000Z",
+    "receivedAt": "2026-12-26T10:25:13.000Z",
     "firstSeenAt": "2026-10-15T10:34:45.000Z",
-    "lastSeenAt": "2026-10-15T10:34:45.000Z",
-    "status": "NEW",
+    "lastSeenAt": "2026-12-26T10:25:13.000Z",
+    "status": "UPDATED",
     "priceHistory": [
       {
         "price": 78000,
         "capturedAt": "2026-10-15T10:34:45.000Z"
+      },
+      {
+        "price": 65000,
+        "capturedAt": "2026-12-26T10:25:13.000Z"
       }
     ]
   },
