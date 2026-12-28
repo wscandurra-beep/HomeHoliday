@@ -94,6 +94,15 @@ export function groupListings(items: Listing[], overrides: GroupingOverrides): L
   }).sort((a, b) => new Date(b.primary.firstSeenAt).getTime() - new Date(a.primary.firstSeenAt).getTime());
 }
 
+// Filter sources without changing the persistent property identity.
+export function filterListingGroups(groups: ListingGroup[], filtered: Listing[]): ListingGroup[] {
+  const keys = new Set(filtered.map(listingIdentity));
+  return groups.flatMap(group => {
+    const sources = group.sources.filter(source => keys.has(listingIdentity(source)));
+    return sources.length ? [{ ...group, sources, primary: choosePrimary(sources) }] : [];
+  }).sort((a, b) => new Date(b.primary.firstSeenAt).getTime() - new Date(a.primary.firstSeenAt).getTime());
+}
+
 export function separateListing(overrides: GroupingOverrides, listing: Listing, group: ListingGroup): GroupingOverrides {
   const key = listingIdentity(listing);
   const pairs = group.sources.filter(item => listingIdentity(item) !== key).map(item => pairKey(key, listingIdentity(item)));
