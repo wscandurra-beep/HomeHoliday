@@ -13200,17 +13200,21 @@
       "location": "Bardonecchia",
       "source": "Immobiliare.it",
       "sourceUrl": "https://www.immobiliare.it/annunci/133626008/",
-      "price": 199000,
+      "price": 189000,
       "sqm": 53,
       "rooms": 3,
-      "receivedAt": "2026-10-16T11:04:25.000Z",
+      "receivedAt": "2026-12-28T14:33:51.000Z",
       "firstSeenAt": "2026-10-16T11:04:25.000Z",
-      "lastSeenAt": "2026-12-28T06:35:32.075Z",
-      "status": "ACTIVE",
+      "lastSeenAt": "2026-12-28T14:33:51.000Z",
+      "status": "UPDATED",
       "priceHistory": [
         {
           "price": 199000,
           "capturedAt": "2026-10-16T11:04:25.000Z"
+        },
+        {
+          "price": 189000,
+          "capturedAt": "2026-12-28T14:33:51.000Z"
         }
       ],
       "duplicateGroupId": "b201904726",
@@ -13227,17 +13231,21 @@
       "location": "Bardonecchia",
       "source": "Idealista",
       "sourceUrl": "https://www.idealista.it/immobile/37180321/",
-      "price": 199000,
+      "price": 189000,
       "sqm": 53,
       "rooms": 3,
-      "receivedAt": "2026-10-20T08:10:38.000Z",
+      "receivedAt": "2026-12-28T12:05:58.000Z",
       "firstSeenAt": "2026-10-16T10:45:27.000Z",
-      "lastSeenAt": "2026-12-28T06:35:32.075Z",
-      "status": "ACTIVE",
+      "lastSeenAt": "2026-12-28T12:05:58.000Z",
+      "status": "UPDATED",
       "priceHistory": [
         {
           "price": 199000,
           "capturedAt": "2026-10-16T10:45:27.000Z"
+        },
+        {
+          "price": 189000,
+          "capturedAt": "2026-12-28T12:05:58.000Z"
         }
       ],
       "duplicateGroupId": "b201904726",
@@ -15051,9 +15059,9 @@
       "price": 259000,
       "sqm": 55,
       "rooms": 3,
-      "receivedAt": "2026-12-06T09:09:25.000Z",
+      "receivedAt": "2026-12-28T09:49:07.000Z",
       "firstSeenAt": "2026-12-04T17:38:32.000Z",
-      "lastSeenAt": "2026-12-28T06:35:32.075Z",
+      "lastSeenAt": "2026-12-28T09:49:07.000Z",
       "status": "ACTIVE",
       "priceHistory": [
         {
