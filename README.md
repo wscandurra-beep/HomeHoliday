@@ -11,7 +11,7 @@ HomeHoliday is a personal property scouting and monitoring application that cons
 - Filter by rooms: 1, 2, 3, 4, 5+ or unavailable, in both cards and table
 - Room counts come from provider data, alert text or explicit property names (e.g. bilocale); bedrooms alone are not treated as total rooms
 - Selecting “Non interessante” or “Venduto” automatically moves the property to “Annunci nascosti”; “Ripristina” makes it visible again
-- Legacy annotations with either flag are cleaned up automatically when loaded locally or from the active Supabase workspace, preserving notes and flags. Explicit restores are retained on reload and across devices. Cloud cleanup updates only the visibility marker and skips rows changed concurrently.
+- Legacy annotations with either flag are cleaned up automatically when loaded locally or from the active Neon workspace, preserving notes and flags. Explicit restores are retained on reload and across devices. Cloud cleanup updates only the visibility marker and skips rows changed concurrently.
 - Normalized listing model across providers
 - Price per square meter
 - Status tracking: `NEW`, `ACTIVE`, `UPDATED`, `REMOVED`, `BACK_ONLINE`
@@ -21,7 +21,7 @@ HomeHoliday is a personal property scouting and monitoring application that cons
 - Optional official Immobiliare.it Insights / Realitycs connector
 - Scheduled refresh workflow every 2 hours
 - Responsive React interface published with GitHub Pages
-- Flag e note sincronizzabili fra dispositivi con Supabase Auth
+- Flag e note sincronizzabili fra dispositivi con Neon Auth
 
 ## Architecture
 
@@ -138,29 +138,16 @@ node scripts/refresh-listings.mjs
 
 No API credentials are required for the currently active public tracker.
 
-## Sincronizzazione fra dispositivi con Supabase
+## Sincronizzazione fra dispositivi con Neon
 
-Flag e note restano sempre salvati anche nel browser. Collegando Supabase vengono inoltre sincronizzati sul cloud per l'utente autenticato. L'accesso avviene tramite magic link email, senza password: **Accedi** è riservato alle email già registrate, mentre **Registrati** crea un nuovo account. Al primo accesso le annotazioni locali già presenti vengono trasferite automaticamente.
+Flag e note sono sincronizzati tramite Neon Data API e Managed Better Auth. L'accesso e la registrazione usano un codice monouso ricevuto via email, senza password. Gli account già migrati devono verificare nuovamente la propria email al primo accesso.
 
-1. Crea un progetto su Supabase.
-2. Apri **SQL Editor** ed esegui in ordine i file [`202608230001_create_property_annotations.sql`](supabase/migrations/202608230001_create_property_annotations.sql) e [`202608230002_add_shared_workspaces.sql`](supabase/migrations/202608230002_add_shared_workspaces.sql). Le tabelle usano Row Level Security: soltanto i membri di un gruppo possono leggerne e modificarne le annotazioni.
-3. In **Authentication → URL Configuration** imposta come Site URL e Redirect URL:
-
-   ```text
-   https://wscandurra-beep.github.io/HomeHoliday/
-   ```
-
-4. In GitHub apri **Settings → Secrets and variables → Actions → Variables** e crea:
-
-   ```text
-   VITE_SUPABASE_PUBLISHABLE_KEY=sb_publishable_...
-   ```
-
-5. Avvia nuovamente il workflow **Deploy HomeHoliday to GitHub Pages**.
-
-La publishable key può essere inclusa nel frontend perché l'accesso ai dati è protetto dalle policy RLS. Non inserire mai una `secret` key o la `service_role` key nel repository o nelle variabili Vite.
-
-Per lo sviluppo locale copia `.env.example` in `.env.local`, compila i due valori e avvia `npm run dev`.
+- Progetto: HomeHoliday, PostgreSQL 17, Frankfurt.
+- Configurazione del frontend: `VITE_NEON_DATABASE_URL` è un URL HTTPS pubblico, senza credenziali.
+- Lo schema in [neon/migrations/202612280001_homeholiday.sql](neon/migrations/202612280001_homeholiday.sql) va applicato dopo aver abilitato Neon Auth e Data API senza grant automatici.
+- RLS e procedure controllano l'accesso tramite identità verificata e appartenenza al gruppo; gli inviti non sono esposti direttamente.
+- Non committare backup, chiavi API, stringhe di connessione PostgreSQL o credenziali SMTP. Per sviluppare in locale, copia `.env.example` in `.env.local` e usa un branch Neon di test con localhost autorizzato.
+- Le migrazioni Supabase precedenti sono conservate come storico di rollback, non usate dal frontend.
 
 ### Gruppi condivisi
 

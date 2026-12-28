@@ -1,0 +1,19 @@
+name: HomeHoliday CI
+on:
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci
+      - run: npm test
+      - run: npm run build
+        env:
+          VITE_NEON_DATABASE_URL: https://ep-silent-night-bhjlbvsy.c-10.eu-central-1.aws.neon.tech/neondb
