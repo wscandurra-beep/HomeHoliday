@@ -12,12 +12,12 @@
     "gmail:authorize": "node scripts/gmail/authorize.mjs"
   },
   "dependencies": {
-    "@supabase/supabase-js": "latest",
     "@vitejs/plugin-react": "latest",
     "vite": "latest",
     "typescript": "latest",
     "react": "latest",
-    "react-dom": "latest"
+    "react-dom": "latest",
+    "@neon/neon-js": "0.10.4"
   },
   "devDependencies": {
     "@types/react": "latest",

@@ -33,12 +33,14 @@ jobs:
           node-version: 22
 
       - name: Install dependencies
-        run: npm install
+        run: npm ci
+
+      - name: Run tests
+        run: npm test
 
       - name: Build
         env:
-          VITE_SUPABASE_URL: https://wopmanmtdlupgefbzdel.supabase.co
-          VITE_SUPABASE_PUBLISHABLE_KEY: ${{ vars.VITE_SUPABASE_PUBLISHABLE_KEY }}
+          VITE_NEON_DATABASE_URL: https://ep-silent-night-bhjlbvsy.c-10.eu-central-1.aws.neon.tech/neondb
         run: npm run build
 
       - name: Setup Pages
