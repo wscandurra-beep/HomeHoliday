@@ -7362,8 +7362,8 @@
     "sourceUrl": "https://www.casa.it/immobili/55501355/",
     "status": "NEW",
     "firstSeenAt": "2026-12-21T18:24:33.000Z",
-    "lastSeenAt": "2026-12-23T09:44:44.000Z",
-    "receivedAt": "2026-12-23T09:44:44.000Z",
+    "lastSeenAt": "2026-12-30T10:05:14.000Z",
+    "receivedAt": "2026-12-30T10:05:14.000Z",
     "priceHistory": [
       {
         "price": 165000,
@@ -7512,9 +7512,9 @@
     "price": 120000,
     "sqm": 38,
     "rooms": 1,
-    "receivedAt": "2026-12-29T10:21:18.000Z",
+    "receivedAt": "2026-12-30T10:05:14.000Z",
     "firstSeenAt": "2026-12-29T10:21:18.000Z",
-    "lastSeenAt": "2026-12-29T10:21:18.000Z",
+    "lastSeenAt": "2026-12-30T10:05:14.000Z",
     "status": "NEW",
     "priceHistory": [
       {
@@ -7534,9 +7534,9 @@
     "price": 120000,
     "sqm": 38,
     "rooms": 1,
-    "receivedAt": "2026-12-29T10:10:48.000Z",
+    "receivedAt": "2026-12-30T09:51:08.000Z",
     "firstSeenAt": "2026-12-29T10:10:48.000Z",
-    "lastSeenAt": "2026-12-29T10:10:48.000Z",
+    "lastSeenAt": "2026-12-30T09:51:08.000Z",
     "status": "NEW",
     "priceHistory": [
       {
@@ -7545,5 +7545,67 @@
       }
     ],
     "floor": "2° piano"
+  },
+  {
+    "id": "idealista-37970519",
+    "externalId": "37970519",
+    "source": "Idealista",
+    "title": "Bilocale in Viale della Vittoria, 21, Bardonecchia",
+    "sourceUrl": "https://www.idealista.it/immobile/37970519/",
+    "location": "Bardonecchia",
+    "price": 134000,
+    "sqm": 40,
+    "rooms": 2,
+    "floor": "1° piano",
+    "status": "NEW",
+    "receivedAt": "2026-12-30T11:41:53.000Z",
+    "firstSeenAt": "2026-12-30T11:41:53.000Z",
+    "lastSeenAt": "2026-12-30T11:41:53.000Z",
+    "priceHistory": [
+      {
+        "price": 134000,
+        "capturedAt": "2026-12-30T11:41:53.000Z"
+      }
+    ],
+    "duplicateGroupId": "2e7349a30d",
+    "duplicateSources": [
+      "Casa.it",
+      "Idealista",
+      "Immobiliare.it",
+      "Idealista",
+      "Immobiliare.it"
+    ]
+  },
+  {
+    "id": "immobiliare-136043121",
+    "externalId": "136043121",
+    "source": "Immobiliare.it",
+    "title": "Bilocale viale della Vittoria 21, Centro, Bardonecchia",
+    "sourceUrl": "https://www.immobiliare.it/annunci/136043121/",
+    "location": "Bardonecchia",
+    "price": 134000,
+    "sqm": 40,
+    "rooms": 2,
+    "floor": "1° piano",
+    "status": "NEW",
+    "receivedAt": "2026-12-30T11:57:12.000Z",
+    "firstSeenAt": "2026-12-30T11:57:12.000Z",
+    "lastSeenAt": "2026-12-30T11:57:12.000Z",
+    "priceHistory": [
+      {
+        "price": 134000,
+        "capturedAt": "2026-12-30T11:57:12.000Z"
+      }
+    ],
+    "bathrooms": 1,
+    "sellerType": "Agenzia",
+    "duplicateGroupId": "2e7349a30d",
+    "duplicateSources": [
+      "Casa.it",
+      "Idealista",
+      "Immobiliare.it",
+      "Idealista",
+      "Immobiliare.it"
+    ]
   }
 ]
